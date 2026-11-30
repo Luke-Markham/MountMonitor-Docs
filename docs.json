@@ -241,6 +241,15 @@
               "shop-setup/overview",
               "shop-setup/business-details",
               "shop-setup/price-list",
+              {
+                "group": "Job Form",
+                "expanded": false,
+                "pages": [
+                  "shop-setup/customize-the-job-form",
+                  "shop-setup/manage-dropdown-lists",
+                  "tagging/manage-tag-lists"
+                ]
+              },
               "shop-setup/mount-types",
               "shop-setup/stages",
               "shop-setup/job-templates",
