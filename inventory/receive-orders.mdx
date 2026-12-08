@@ -1,28 +1,38 @@
 ---
 title: "Receive an order and attach receipts"
 description: "Record what arrived, what you paid, and the paperwork for your order."
-status: "placeholder"
+status: "draft"
 sidebarTitle: "Receive an order"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Check in supplies when they arrive. MountMonitor adds the quantities you receive to **Stock** and records the cost in **Money Spent**.
 
-## Planned topics
+## Check in a delivery
 
-- Receive all or part of an order.
-- Confirm actual received quantities and unit prices.
-- Set the received date, discount, tax and shipping.
-- Attach and review receipts or invoices.
-- Handle remaining items or close an order short.
-- Correct order details and explain how received dates affect Money Spent.
+1. Open **Inventory** and select **Orders**.
+2. Find the order, open its three-dot menu, and select **Receive Items**.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/receive-menu.jpg" alt="The three-dot menu on order PO-21, with Receive Items at the top." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1036 477 L 1119 494 M 1105.1 481.0 L 1119 494 L 1101.1 500.5" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1036 477 L 1119 494 M 1105.1 481.0 L 1119 494 L 1101.1 500.5" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Inventory and suppliers](/inventory/overview)
-- [Create and manage supply orders](/inventory/create-orders)
-- [Correct stock counts and review changes](/inventory/adjust-stock)
-- [Expenses](/expenses/overview)
-- [Cash flow report](/reports/cash-flow)
-- [Review materials and costs by job](/expenses/review-job-costs)
+3. For each item, check the quantity received and the actual unit price. Enter zero for anything that’s still on the way.
+4. Set **Date received**. Enter any discount, tax, or shipping for this delivery. You can also record the payment method.
+5. Under **Documents (optional)**, attach the receipt or supplier invoice if you have one.
+6. Check the total and select **Receive Items**.
+
+<div style={{ maxWidth: "620px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/receive.jpg" alt="Receive Items dialog with an earliner quantity and unit price, received date, shipping, tax, and the document upload area." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+Select the order to expand it and open its attached documents. The received date is used for **Money Spent**, so check the date if you enter a delivery later.
+
+## Receive the rest of a shipment
+
+If only part of an order arrives, the order shows **Partially Received**. Use **Receive Items** again when the rest arrives. Only enter the quantities and charges for that delivery.
+
+If the supplier confirms the remaining items won’t arrive, open the order’s three-dot menu and select **Close at received qty**. The order is closed using the quantities already checked in.

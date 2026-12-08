@@ -1,25 +1,74 @@
 ---
 title: "Correct stock counts and review changes"
 description: "Bring stock quantities up to date and find out why a quantity changed."
-status: "placeholder"
+status: "draft"
 sidebarTitle: "Correct stock counts"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Correct your stock count after checking the shelf, for example if a box was miscounted or an item was damaged. Open **Adjustments** to see what changed and when.
 
-## Planned topics
+## Correct an item’s stock count
 
-- Correct one or several stock quantities.
-- Explain how adjustments differ from receiving an order.
-- Review manual changes, order receipts, material assignment and removal.
-- Follow a stock change back to its order or job.
-- Identify who made a change and when.
+1. Open **Inventory**, then select **Stock**.
+2. Search for the item. In its **Stock** column, enter how many you have on hand now. If the list shows three earliners and you count two, enter **2**.
+3. Select **Save Changes** at the bottom of the screen.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/change-count.jpg" alt="The Stock tab with medium earliners changed to two, and the Save Changes button at the bottom." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1027 366 L 1082 415 M 1076.5 396.8 L 1082 415 L 1063.3 411.6" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1027 366 L 1082 415 M 1076.5 396.8 L 1082 415 L 1063.3 411.6" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 905 787 L 840 830 M 859.0 829.3 L 840 830 L 848.0 812.8" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 905 787 L 840 830 M 859.0 829.3 L 840 830 L 848.0 812.8" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Inventory and suppliers](/inventory/overview)
-- [Add and manage stock](/inventory/manage-stock)
-- [Receive an order and attach receipts](/inventory/receive-orders)
-- [Add materials used on a job](/inventory/materials-on-jobs)
+<Tip>
+Use **Orders** for supplies you buy. Receiving the order adds the items to stock and records the purchase in **Money Spent**. A manual adjustment changes the count only. [Receive an order and attach receipts](/inventory/receive-orders)
+</Tip>
+
+## Correct several stock counts at once
+
+1. In **Stock**, select the checkbox next to each item you want to update.
+2. Select **Actions**, then **Adjust stock**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/adjust-stock-menu.jpg" alt="Two earliner sizes selected in Stock, with Adjust stock in the open Actions menu." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 313 222 L 248 249 M 266.8 252.0 L 248 249 L 259.1 233.6" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 313 222 L 248 249 M 266.8 252.0 L 248 249 L 259.1 233.6" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+3. Enter the count you have on hand for each item in **Adjust Stock**.
+4. Select **Save Changes**.
+
+<div style={{ maxWidth: "620px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/bulk-adjust.jpg" alt="Adjust Stock dialog with corrected counts of nine small earliners and two medium earliners." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+## See why stock changed
+
+Open **Inventory** and select **Adjustments**. The newest changes appear first. Each entry shows the item, the date and time, how much was added or taken out of stock, and the reason. The team member appears when their name was recorded with the change.
+
+| Type | What happened |
+| --- | --- |
+| **Manual** | Someone changed the stock count directly. |
+| **Order Received** | Supplies were added when a delivery was checked in. Select the order number to see the order. |
+| **Material Assigned** | Supplies were taken out of stock for a mount or service. Select the job number when it appears. |
+| **Material Removed** | Supplies were returned to stock after a job was updated. Select the job number when it appears. |
+| **Archived** | The item was removed from inventory. The reason shows any remaining stock that was written off. |
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/adjustment-history.jpg" alt="Adjustments history showing manual corrections and links to job 280 and purchase order PO-25." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1231 656 L 1158 690 M 1176.9 692.2 L 1158 690 L 1168.5 674.2" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1231 656 L 1158 690 M 1176.9 692.2 L 1158 690 L 1168.5 674.2" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1277 812 L 1216 857 M 1234.9 855.4 L 1216 857 L 1223.1 839.4" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1277 812 L 1216 857 M 1234.9 855.4 L 1216 857 L 1223.1 839.4" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+The **Quantity** column shows the change. For example, **−1** means one unit came out of stock. Go to **Stock** for the current count.
+
+[Add materials used on a job](/inventory/materials-on-jobs)

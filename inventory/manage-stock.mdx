@@ -1,24 +1,46 @@
 ---
 title: "Add and manage stock"
 description: "Add supplies to your stock list and see what is running low."
-status: "placeholder"
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Use **Stock** for the supplies you keep on hand. Add items yourself for things you buy locally or already have in the shop, or start with an item from a supplier catalog. [Find supplies in supplier catalogs](/inventory/supplier-catalogs)
 
-## Planned topics
+## Add an item yourself
 
-- Add a custom item or an item from a supplier catalog.
-- Set item code, description, supplier, cost, starting quantity and reorder threshold.
-- Search, filter and sort stock; identify low or negative stock.
-- Edit an item or remove it from inventory.
-- Explain the difference between starting stock and recording a purchase.
+1. Open **Inventory** and select **Stock**.
+2. Select **Add Item** at the bottom right.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/stock.jpg" alt="Inventory Stock tab showing item codes, suppliers, stock counts and the Add Item button at the bottom right." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1210 798 L 1300 852 M 1291.2 835.2 L 1300 852 L 1281.0 852.2" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1210 798 L 1300 852 M 1291.2 835.2 L 1300 852 L 1281.0 852.2" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Inventory and suppliers](/inventory/overview)
-- [Find supplies in supplier catalogs](/inventory/supplier-catalogs)
-- [Correct stock counts and review changes](/inventory/adjust-stock)
-- [Create and manage supply orders](/inventory/create-orders)
+3. Enter a **SKU / Code** and a **Description**. Use the supplier’s item code or make up one that works for your shop. You can also add a **Supplier Name** and a photo.
+4. Enter the **Cost Price** for one of the items you count in stock. For example, enter the price of one bottle if you count by the bottle.
+5. Enter your **Initial Stock**. Use the number already on the shelf, or enter zero if you’re setting up the item to order later.
+6. Set a **Reorder Threshold** if you want the item flagged as low at or below that count. Leave it at zero to skip the low-stock alert for this item.
+7. Select **Add to Inventory**.
+
+<div style={{ maxWidth: "530px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/add-item.jpg" alt="Add Inventory Item filled in for Shop Degreaser, with a 1-quart size, initial stock of three, and a reorder threshold of two." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+**Size of one** is optional. If you have three 1-quart bottles of degreaser, enter **1 qt** for the size and **3** for the count. MountMonitor can show how much you have in total.
+
+<Tip>
+Use **Initial Stock** to enter what is already on hand when you set up inventory. To record a purchase in **Money Spent** and add the items to stock in one step, receive it as an order. [Receive an order and attach receipts](/inventory/receive-orders)
+</Tip>
+
+## Find supplies and update their details
+
+- Search **Stock** by item code, description, or supplier. Use the filter icon next to search and select **Low Stock** to see items that are running low.
+- Select the three dots on an item and choose **Edit item** to change its details, cost, or reorder threshold. Select **Save Changes** when you’re done.
+- If the count is off after checking the shelf, update it and review the change under **Adjustments**. [Correct stock counts and review changes](/inventory/adjust-stock)
+
+When it’s time to replenish your stock, start an order from the **Orders** tab. [Create and manage supply orders](/inventory/create-orders)
+
+You can also track what you take off the shelf for a mount or service. [Add materials used on a job](/inventory/materials-on-jobs)

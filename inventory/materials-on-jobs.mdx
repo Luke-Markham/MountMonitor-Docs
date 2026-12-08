@@ -1,27 +1,61 @@
 ---
 title: "Add materials used on a job"
 description: "Record the supplies used for a mount so your stock and job costs stay up to date."
-status: "placeholder"
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Record the supplies you use on a mount or service, from a shoulder form and a pair of eyes to a quarter-quart of tanning solution. When you save the job, MountMonitor takes those amounts out of stock and records what they cost your shop.
 
-## Planned topics
+## Add materials to a mount or service
 
-- Select stock items as materials on a job or mount.
-- Set material quantities and review cost.
-- Change or remove materials and understand stock changes.
-- Assign an inventory item to a job after scanning its tag.
-- Handle out-of-stock or negative stock prompts.
-- Find material costs in Expenses.
+1. Open the job from **Jobs** and select **Edit Job** at the bottom right. You can also add materials while creating a new job.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/materials-edit-job.jpg" alt="Job 280 with its whitetail shoulder mount and the Edit Job button at the bottom right." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1247 779 L 1334 833 M 1315 832 L 1334 833 L 1325 816" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1247 779 L 1334 833 M 1315 832 L 1334 833 L 1325 816" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Inventory and suppliers](/inventory/overview)
-- [Add and manage stock](/inventory/manage-stock)
-- [Correct stock counts and review changes](/inventory/adjust-stock)
-- [Review materials and costs by job](/expenses/review-job-costs)
-- [Understand mounts and services](/mounts-and-services/overview)
-- [Print inventory tags](/tags-and-printing/print-stock-tags)
+2. In **Mounts & Services**, expand the mount or service you’re working on and scroll to **Materials**.
+3. Use **Search Materials** to find the supply by name or item code. Check the stock count beside the result, then select the item. If it’s missing, add it to **Stock** first. [Add and manage stock](/inventory/manage-stock)
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/materials-search.jpg" alt="Search Materials inside a whitetail mount, showing two eye options with their costs and stock counts." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 357 413 L 274 447 M 286 432 L 274 447 L 293 448" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 357 413 L 274 447 M 286 432 L 274 447 L 293 448" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+4. Enter how much you used. For supplies with **Size of one** set in Inventory, use the unit shown in the quantity box. For example, enter **0.25 qt** when you use a quarter of a 1-quart bottle.
+5. Review **Material Cost** and select **Update Job**. On a new job, select **Create Job**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/materials-quantities.jpg" alt="Four supplies assigned to a whitetail mount, including 0.25 qt of tanning solution, with the Material Cost total and Update Job button." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1118 708 L 1198 747 M 1179 748 L 1198 747 L 1187 731 M 1229 816 L 1287 851 M 1268 850 L 1287 851 L 1278 834" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1118 708 L 1198 747 M 1179 748 L 1198 747 L 1187 731 M 1229 816 L 1287 851 M 1268 850 L 1287 851 L 1278 834" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+**Material Cost** is what the supplies cost your shop. The amount you charge your client comes from the mount or service’s **Price** field.
+
+## Correct a quantity or remove a material
+
+Open **Edit Job** and return to **Materials** on the mount or service. Change the quantity or use the trash icon next to the material, then select **Update Job**. MountMonitor puts the difference back in stock when you reduce a quantity and returns the full amount when you remove the material.
+
+If you assign more than the amount shown in stock, the count can go below zero. Check what’s on the shelf and whether an incoming order still needs to be received. [Receive an order and attach receipts](/inventory/receive-orders)
+
+## Assign a supply by scanning its tag
+
+1. Use your phone to scan the QR code on the inventory item’s printed tag.
+2. Select **Assign to a Mount**, then scan the QR code on the mount’s part tag.
+3. Check the confirmation. Each assignment adds one stock unit to that mount. If the item is out of stock, MountMonitor asks you to confirm before assigning it.
+
+[Print inventory tags](/tags-and-printing/print-stock-tags)
+
+## Review the materials used
+
+On a saved job, select **Mounts/Services**, expand the mount or service, and open **Materials**. To see material costs across jobs, open **Expenses**, select **Used on Jobs**, then select **By Job**.

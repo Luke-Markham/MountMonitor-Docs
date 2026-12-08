@@ -1,26 +1,42 @@
 ---
 title: "Create and manage supply orders"
 description: "Build an order from your inventory items and track it until the supplies arrive."
-status: "placeholder"
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Build a restock order from the supplies in **Stock**. MountMonitor groups the items by supplier so you can work through each purchase and see what’s still on the way.
 
-## Planned topics
+## Create a supply order
 
-- Choose items and quantities, grouped by supplier.
-- Set order date, discounts and notes.
-- Save a draft and understand To Order versus Ordered.
-- Open supported supplier checkout or export the order.
-- Record that an order was placed and manage unneeded orders.
-- Explain that saving an order does not itself purchase supplies.
+1. Open **Inventory**, select **Orders**, then select **New Order**.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/orders.jpg" alt="Orders tab with supply orders and their statuses, and the New Order button at the bottom right." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1190 798 L 1284 856 M 1275.4 839.0 L 1284 856 L 1265.0 855.9" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1190 798 L 1284 856 M 1275.4 839.0 L 1284 856 L 1265.0 855.9" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Inventory and suppliers](/inventory/overview)
-- [Find supplies in supplier catalogs](/inventory/supplier-catalogs)
-- [Receive an order and attach receipts](/inventory/receive-orders)
-- [Add and manage stock](/inventory/manage-stock)
-- [Prepare a form ordering report](/reports/form-ordering)
+2. Search for a product or item code. If you can’t find an item, add it to **Stock** first. [Add and manage stock](/inventory/manage-stock)
+3. In **Qty**, enter how many units to order for each item. The **Stock** column shows how many you have on hand.
+4. Check the order date and totals. Enter a supplier discount if it applies.
+5. Select **Create order**. If you’re still working on the list, select **Save Draft** instead.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/create-order.jpg" alt="New order with two types of earliners, their order quantities, supplier total, and the Create order button." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1230 795 L 1308 842 M 1299.3 825.1 L 1308 842 L 1289.0 842.1" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1230 795 L 1308 842 M 1299.3 825.1 L 1308 842 L 1289.0 842.1" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+If you order from more than one supplier, MountMonitor saves a separate order for each supplier. A new order you’ve finished preparing appears under **To Order**. You can add a note in **Order created** to keep the supplier’s confirmation or another reference handy.
+
+## Place the order with your supplier
+
+1. Use **Order on supplier site** or **Complete order at [supplier name]** when the option appears. Check the cart and finish the purchase on the supplier’s site.
+2. If you place orders by phone or another way, use **Download summary** to get a list of the products and quantities. You can also find **Download order summary** in the order’s three-dot menu.
+3. Once you’ve placed the order, return to **Orders**. If it still shows **To Order**, open its three-dot menu and select **Mark Ordered**.
+
+If you already bought the supplies and have them on hand, you can select **Mark as received now** in **Order created** to check in the whole order. To enter the actual amounts you paid, attach a receipt, or receive only some of the items, use **Receive Items** from the order’s menu. [Receive an order and attach receipts](/inventory/receive-orders)
