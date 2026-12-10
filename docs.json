@@ -93,6 +93,7 @@
               "jobs/change-the-client-on-a-job",
               "jobs/add-notes-and-files",
               "jobs/update-several-jobs",
+              "jobs/print-job-cards",
               "jobs/close-or-reopen-a-job",
               "jobs/delete-a-job",
               "jobs/check-job-history",
@@ -151,14 +152,13 @@
             ]
           },
           {
-            "group": "Tags and printing",
+            "group": "Tag printing",
             "expanded": false,
             "pages": [
               "tags-and-printing/overview",
-              "tags-and-printing/print-mount-tags",
               "tags-and-printing/connect-a-tag-printer",
+              "tags-and-printing/print-mount-tags",
               "tags-and-printing/print-location-tags",
-              "tags-and-printing/print-job-cards",
               "tags-and-printing/print-stock-tags",
               "tags-and-printing/fix-printing-problems"
             ]
@@ -331,6 +331,10 @@
     {
       "source": "/payments/enter-card-details",
       "destination": "/payments/record-a-payment#enter-card-details-manually"
+    },
+    {
+      "source": "/tags-and-printing/print-job-cards",
+      "destination": "/jobs/print-job-cards"
     }
   ]
 }

@@ -1,23 +1,100 @@
 ---
 title: "Choose and connect a tag printer"
 description: "Set up the printing path supported by your shop and device."
-status: "placeholder"
+status: "draft"
 sidebarTitle: "Set up a tag printer"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Set up a SATO CT4-LX to print tags directly from MountMonitor. The **Printer** setting is available on Pro and Master plans. If you use a different printer or need help choosing labels or ribbon, check with MountMonitor support. [Contact support](mailto:contact@mountmonitor.com)
 
-## Planned topics
+## Load the tags and ribbon
 
-- Explain the normal desktop-printer fallback and when a specialist tag printer is useful.
-- Use the app’s current support guidance to confirm supported printer, tag material, and size.
-- Connect a supported USB printer from printer settings and allow the browser device selection.
-- Check Connected Printer and readiness, use Re-check Printer, and disconnect or reconnect when needed.
+Have your CT4-LX, its power cable, a USB printer cable, black resin ribbon, and 4 × 4 inch tags ready. The square **USB-B** end goes into the printer. Plug the USB-A or USB-C end directly into your computer. [Example USB printer cable](https://www.walmart.com/ip/18254202756)
 
-## Related guides
+1. Connect power and USB. Leave the printer off while you load the tags and ribbon.
+2. Load the ribbon and pull it snug. Feed the tags under both guides, with the black line on the backing facing down. Close the printer cover firmly.
 
-- [Understand tags and printing](/tags-and-printing/overview)
-- [Print or reprint mount and part tags](/tags-and-printing/print-mount-tags)
-- [Fix tag and job-card printing problems](/tags-and-printing/fix-printing-problems)
+**Load the ribbon**
+
+<iframe
+  className="w-full aspect-video rounded-lg"
+  src="https://www.youtube-nocookie.com/embed/GrhTKez0buo"
+  title="Load the ribbon on a SATO CT4-LX"
+  referrerPolicy="strict-origin-when-cross-origin"
+  allow="autoplay; encrypted-media; picture-in-picture"
+  allowFullScreen
+></iframe>
+
+[Watch the ribbon video on YouTube](https://www.youtube.com/watch?v=GrhTKez0buo) · [SATO’s written ribbon instructions](https://www.manual.sato-global.com/printer/ct4-lx/main/04mdm_st00097t_setribbon.html)
+
+**Load the tags**
+
+<iframe
+  className="w-full aspect-video rounded-lg"
+  src="https://www.youtube-nocookie.com/embed/7SpNUQkUsNo"
+  title="Load the tag roll on a SATO CT4-LX"
+  referrerPolicy="strict-origin-when-cross-origin"
+  allow="autoplay; encrypted-media; picture-in-picture"
+  allowFullScreen
+></iframe>
+
+[Watch the tag roll video on YouTube](https://www.youtube.com/watch?v=7SpNUQkUsNo) · [SATO’s written tag roll instructions](https://www.manual.sato-global.com/printer/ct4-lx/main/04mdm_st00102t_loadmediaroll.html)
+
+3. Turn the printer on. Follow the **Startup Guide**. If the printer is already set up, open **Settings → Tools → Media Startup** on the printer screen and follow the prompts. [SATO Startup Guide](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-256ED5AB-D56E-47ED-8B73-CB9E5AACD536.html) · [SATO Media Startup](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-17D4F72C-069D-4C98-87DB-D08D092E70D5.html)
+4. Use these settings for the MountMonitor tags.
+
+| Setting | Value |
+| --- | --- |
+| **Unit** | **dot** |
+| **Print Method** | **Use Ribbon** |
+| **Sensor Type** | **Gap** |
+| **Label Waste Prevention** | **Off** |
+
+For a **203 dpi** CT4-LX, set **Label Width** and **Label Length** to **812 dots** for 4 × 4 inch tags. If the setup prompts skip those fields, open **Settings → Printing** on the printer. The printer screen shows its resolution in the upper-left corner. Check with MountMonitor support for a 305 dpi unit before using these settings. [Check the printer’s resolution](https://helpcenter.sato-global.com/hc/en-001/articles/61843277529625-CT4-LX-How-to-check-a-Printhead-resolution-dpi) · [SATO Printing menu](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-89FD8FB4-179E-4D7E-A0D7-083B9A860F37.html)
+
+With the printer offline, tap **Feed**. Check that the first few tags feed straight and stop at the gap. Then tap **Go Online**.
+
+## Set up the Windows USB driver
+
+On a Mac, skip to [Connect the printer in MountMonitor](#connect-the-printer-in-mountmonitor). On Windows, use **WinUSB** so Chrome or Edge can send tags directly to the printer. This replaces the Windows driver for the SATO on that computer and may affect other apps that print to it.
+
+1. With the printer on and connected by USB, download and open Zadig from its official site. [Download Zadig](https://zadig.akeo.ie/)
+2. Select **Options → List All Devices**.
+3. Select the **SATO CT4-LX** in the device list. It may appear as **CT4-LX** or **SATO USB Device**. To check which entry is yours, unplug the printer and reconnect it. Look for the entry that disappears and returns.
+4. With that device selected, choose **WinUSB** as the new driver. Select **Install Driver** or **Replace Driver** and wait for it to finish. Close Zadig.
+
+### If the printer is missing in Zadig
+
+Check that the printer is on and **List All Devices** is selected. Unplug and reconnect the USB cable directly at the computer, then close and reopen Zadig.
+
+If it still doesn’t appear and Windows shows an old entry for that CT4-LX, open Windows **Settings → Bluetooth & devices → Printers & scanners**, select that printer, and select **Remove**. Reconnect the USB cable, reopen Zadig, and repeat the driver steps above. [Microsoft’s printer removal steps](https://support.microsoft.com/en-gb/windows/hardware/printer/add-or-install-a-printer-in-windows)
+
+If you’re unsure which entry belongs to the CT4-LX or it still doesn’t appear, contact MountMonitor support. [Contact support](mailto:contact@mountmonitor.com)
+
+## Connect the printer in MountMonitor
+
+1. Open MountMonitor in Chrome or Microsoft Edge on the computer connected to the SATO. Go to **Settings → Printer**. [Open Printer settings](https://app.mountmonitor.com/settings?tab=tagPrinter)
+2. Select **Connect Printer**. Choose the **SATO CT4-LX** in the browser’s device list and confirm.
+3. Refresh MountMonitor once. In **Printer** settings, check that the SATO appears under **Connected Printer** and shows that it’s ready. Chrome or Edge can reconnect to the printer the next time you use MountMonitor on that computer.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/printer-settings.jpg" alt="Printer settings with Printer selected in the sidebar and the Connect Printer button visible." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 550 283 L 473 246 M 492 247 L 473 246 L 485 262" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 550 283 L 473 246 M 492 247 L 473 246 L 485 262" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+Open a job and select **Tags**. Print one tag and check that the text and QR code fit. Scan the printed code to confirm it opens the intended mount or part. [Print mount and part tags](/tags-and-printing/print-mount-tags)
+
+## Switch to 4 × 2 inch location labels
+
+Load the shorter roll and run **Settings → Tools → Media Startup** again. On a **203 dpi** CT4-LX, keep **Label Width** at **812 dots** and change **Label Length** to **406 dots**. Run **Feed** to check alignment, then return the printer to online mode. When you switch back to 4 × 4 tags, set the length back to **812 dots**. [Print location tags](/tags-and-printing/print-location-tags)
+
+## If the printer stops connecting
+
+Check that the printer is on, the ribbon and labels are loaded, and the cover is closed. Reconnect the USB cable directly to your computer and refresh MountMonitor. If **Re-check Printer** appears in **Settings → Printer**, select it. If the printer is missing, select **Connect Printer** again. On Windows, check in Zadig that the SATO still uses **WinUSB**, especially if it stopped working after an update. [If the printer is missing in Zadig](#if-the-printer-is-missing-in-zadig)
+
+If tags feed unevenly, check that the roll runs under the guides, the ribbon is snug, and **Sensor Type**, **Label Waste Prevention**, and the label size match the settings above. If you still need help, tell support what appears under **Settings → Printer** and whether **Feed** works on the printer itself. [Contact support](mailto:contact@mountmonitor.com)
+
+[Print inventory tags](/tags-and-printing/print-stock-tags)

@@ -1,23 +1,37 @@
 ---
 title: "Print inventory tags"
 description: "Label stock so you can identify materials and use them on jobs."
-status: "placeholder"
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Print a **4 × 4 inch** tag for a stock item, such as a box of earliners or a bottle of tanning solution. The tag shows the item name, item code (SKU), supplier if you’ve entered one, and the date it was added. Scan the QR code to open the item in MountMonitor.
 
-## Planned topics
+You’ll need a connected tag printer loaded with 4 × 4 inch tags. [Set up a tag printer](/tags-and-printing/connect-a-tag-printer)
 
-- Choose the stock item and the tag quantity.
-- Choose the available tag format and printer.
-- Check the printed tag identifies the correct inventory item.
-- Connect scanning an inventory tag to using materials on a job.
+## Print a stock tag
 
-## Related guides
+1. Open **Inventory** and select **Stock**.
+2. Find the item by name or item code. Open the three-dot menu at the right end of its row and select **Print tag**.
 
-- [Understand tags and printing](/tags-and-printing/overview)
-- [Add and manage stock](/inventory/manage-stock)
-- [Add materials used on a job](/inventory/materials-on-jobs)
-- [Fix tag and job-card printing problems](/tags-and-printing/fix-printing-problems)
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/print-tag-menu.jpg" alt="Three-dot menu for medium earliners in the Stock tab, with Print tag available." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1120 457 L 1198 494 M 1179 493 L 1198 494 L 1186 478" fill="none" stroke="white" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1120 457 L 1198 494 M 1179 493 L 1198 494 L 1186 478" fill="none" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+3. Check that the item name and code match the supplies you’re labeling.
+4. Enter the number of **Copies** and select **Print**. MountMonitor sends the tags to your connected printer.
+
+<div style={{ maxWidth: "460px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/inventory/print-tag-preview.jpg" alt="Print Tag preview with the earliner name, SKU, supplier, date, QR code, and controls for Copies and Print." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+You can preview the tag before connecting a printer. **Print** becomes available when the preview is loaded and the printer is connected.
+
+## Scan the tag at the bench
+
+Scan the printed QR code with your phone and check that the item shown matches the supplies you labeled. From the item page, select **View in Inventory** to find it in Stock, or select **Assign to a Mount** and scan the mount’s part tag to use one stock unit on that mount. [Add materials used on a job](/inventory/materials-on-jobs#assign-a-supply-by-scanning-its-tag)
+
+[Fix printing problems](/tags-and-printing/fix-printing-problems)

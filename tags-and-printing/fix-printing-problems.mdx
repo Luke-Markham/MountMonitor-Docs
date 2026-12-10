@@ -1,26 +1,35 @@
 ---
-title: "Fix tag and job-card printing problems"
+title: "Fix tag printing problems"
 description: "Check the printer, preview, and selected items when printing does not work as expected."
-status: "placeholder"
+status: "draft"
 sidebarTitle: "Fix printing problems"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Start by checking the tag preview and your dedicated printer’s connection. [Set up a tag printer](/tags-and-printing/connect-a-tag-printer)
 
-## Planned topics
+## The preview or Print button is missing
 
-- Identify whether the shop is using browser printing, a USB tag printer, or a configured print queue.
-- Check printer power, loaded labels, closed print head, and the readiness indicator.
-- Use Re-check Printer and reconnect using supported browser/device settings.
-- Distinguish generating a preview from sending a print job.
-- Check current tag selection, browser print destination, and the correct replacement tag after part changes.
-- Collect the useful details for support if printing continues to fail.
+- **Mount tags.** Check the box beside **Whole** or the parts you need, then select **Preview Tags**.
+- **Location tags.** In **Settings → Locations**, select **Edit Locations**, expand a location, and find **Location Tags**.
+- **Inventory tags.** Wait for the tag preview to load and check the printer connection. Both are required to enable **Print**.
 
-## Related guides
+If a preview fails to load, close the print window and try again. If the page is missing a printing control, check your plan and whether you can edit the relevant settings.
 
-- [Understand tags and printing](/tags-and-printing/overview)
-- [Choose and connect a tag printer](/tags-and-printing/connect-a-tag-printer)
-- [Print or reprint mount and part tags](/tags-and-printing/print-mount-tags)
-- [Fix problems scanning tags](/parts-and-locations/fix-scanning-problems)
+## Nothing comes out of the tag printer
+
+1. Check the power and USB cable. Make sure the ribbon and labels are loaded and the cover is closed.
+2. Open **Settings → Printer** in Chrome or Edge on the computer attached to the printer. Look for **Connected Printer** and the ready message.
+3. If **Re-check Printer** appears, select it. If the printer is missing, reconnect the USB cable and use **Connect Printer** again.
+4. If your shop has more than one print location, check that **This device is at** under **Settings → Printer** matches the shop where you want the tags to print.
+
+For a SATO on Windows, the setup guide also covers checking the USB driver if the printer previously worked and now won’t connect. [Set up a tag printer](/tags-and-printing/connect-a-tag-printer#if-the-printer-stops-connecting)
+
+## The tag is clipped, skips labels, or won’t scan
+
+- **Clipped or misaligned.** Check that the loaded label roll matches the size in the printer settings. Use **Feed** to check that the roll advances straight and stops at the gap. [Check SATO tag sizes and settings](/tags-and-printing/connect-a-tag-printer#load-the-tags-and-ribbon)
+- **Wrong mount or part.** Check the job number, mount ID, and part in the preview. If you’ve split or combined parts, reprint from the current job and replace the old labels. [Reprint a mount or part tag](/tags-and-printing/print-mount-tags#replace-a-tag)
+- **QR code won’t scan.** Check that the code printed in full and is clear. Reprint a worn or smudged label, then scan it with your phone to verify the record opens.
+
+## Get help with a print problem
+
+Tell support what you’re trying to print, your printer model, and what appears in **Settings → Printer**. Include a screenshot of the preview or a photo of the printed tag if it helps show the problem. [Contact support](mailto:contact@mountmonitor.com)
