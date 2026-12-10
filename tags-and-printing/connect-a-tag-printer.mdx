@@ -40,23 +40,15 @@ Have your CT4-LX, its power cable, a USB printer cable, black resin ribbon, and 
 
 [Watch the tag roll video on YouTube](https://www.youtube.com/watch?v=7SpNUQkUsNo) · [SATO’s written tag roll instructions](https://www.manual.sato-global.com/printer/ct4-lx/main/04mdm_st00102t_loadmediaroll.html)
 
-3. Turn the printer on. Follow the **Startup Guide**. If the printer is already set up, open **Settings → Tools → Media Startup** on the printer screen and follow the prompts. [SATO Startup Guide](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-256ED5AB-D56E-47ED-8B73-CB9E5AACD536.html) · [SATO Media Startup](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-17D4F72C-069D-4C98-87DB-D08D092E70D5.html)
-4. Use these settings for the MountMonitor tags.
-
-| Setting | Value |
-| --- | --- |
-| **Unit** | **dot** |
-| **Print Method** | **Use Ribbon** |
-| **Sensor Type** | **Gap** |
-| **Label Waste Prevention** | **Off** |
-
-For a **203 dpi** CT4-LX, set **Label Width** and **Label Length** to **812 dots** for 4 × 4 inch tags. If the setup prompts skip those fields, open **Settings → Printing** on the printer. The printer screen shows its resolution in the upper-left corner. Check with MountMonitor support for a 305 dpi unit before using these settings. [Check the printer’s resolution](https://helpcenter.sato-global.com/hc/en-001/articles/61843277529625-CT4-LX-How-to-check-a-Printhead-resolution-dpi) · [SATO Printing menu](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-89FD8FB4-179E-4D7E-A0D7-083B9A860F37.html)
-
-With the printer offline, tap **Feed**. Check that the first few tags feed straight and stop at the gap. Then tap **Go Online**.
+After loading the tags and ribbon, turn on the printer.
 
 ## Set up the Windows USB driver
 
-On a Mac, skip to [Connect the printer in MountMonitor](#connect-the-printer-in-mountmonitor). On Windows, use **WinUSB** so Chrome or Edge can send tags directly to the printer. This replaces the Windows driver for the SATO on that computer and may affect other apps that print to it.
+<Card title="On a Mac? Skip Windows setup" icon="arrow-right" href="#set-the-label-size">
+  Continue to label sizing and calibration.
+</Card>
+
+On Windows, use **WinUSB** so Chrome or Edge can send tags directly to the printer. This replaces the Windows driver for the SATO on that computer and may affect other apps that print to it.
 
 1. With the printer on and connected by USB, download and open Zadig from its official site. [Download Zadig](https://zadig.akeo.ie/)
 2. Select **Options → List All Devices**.
@@ -70,6 +62,40 @@ Check that the printer is on and **List All Devices** is selected. Unplug and re
 If it still doesn’t appear and Windows shows an old entry for that CT4-LX, open Windows **Settings → Bluetooth & devices → Printers & scanners**, select that printer, and select **Remove**. Reconnect the USB cable, reopen Zadig, and repeat the driver steps above. [Microsoft’s printer removal steps](https://support.microsoft.com/en-gb/windows/hardware/printer/add-or-install-a-printer-in-windows)
 
 If you’re unsure which entry belongs to the CT4-LX or it still doesn’t appear, contact MountMonitor support. [Contact support](mailto:contact@mountmonitor.com)
+
+## Set the label size
+
+If the printer shows the first-time **Startup Guide**, finish its prompts. Choose **dot** for **Unit** and use the choices under [Run Media Startup](#run-media-startup) when asked about the tags. Then set the width and length in **Printing**. [SATO Startup Guide](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-256ED5AB-D56E-47ED-8B73-CB9E5AACD536.html)
+
+1. On the printer screen, tap **GO OFFLINE** if it’s online. Check the resolution in the upper-left corner. The values below are for a **203 dpi** CT4-LX. If yours shows **305 dpi**, contact MountMonitor support for the right values. [Check the printer’s resolution](https://helpcenter.sato-global.com/hc/en-001/articles/61843277529625-CT4-LX-How-to-check-a-Printhead-resolution-dpi)
+2. Tap **Settings → Printing**. If the size fields use inches or millimeters, go to **Settings → System → Regional → Unit**, choose **dot**, then return to **Printing**.
+3. Tap **Label Width**, enter **812**, then tap the checkmark. Tap **Label Length**, enter **812**, and tap the checkmark again. Both fields should now show **812 dot** for your 4 × 4 inch tags.
+
+<div style={{ maxWidth: "402px", margin: "24px auto" }}>
+  <img src="/images/tag-printing/sato-printing-menu-4x4.png" alt="SATO Printing menu with Label Length and Label Width both set to 812 dot." width="402" height="209" style={{ width: "100%", height: "auto", display: "block", borderRadius: "8px" }} />
+  <p style={{ margin: "8px 0 0", fontSize: "0.875rem" }}>Edited example for 4 × 4 inch tags on a 203 dpi CT4-LX.</p>
+</div>
+
+[SATO Printing menu](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-89FD8FB4-179E-4D7E-A0D7-083B9A860F37.html)
+
+## Run Media Startup
+
+Once the size is set, go back to **Settings** on the printer, tap **Tools**, then **Media Startup**. This helps the printer find where each tag starts and ends.
+
+<div style={{ maxWidth: "402px", margin: "24px auto" }}>
+  <img src="/images/tag-printing/sato-media-startup-menu.png" alt="SATO Tools menu with Media Startup highlighted at the top." width="402" height="209" style={{ width: "100%", height: "auto", display: "block", borderRadius: "8px" }} />
+</div>
+
+1. Choose **Label** for **Media Type**, **Use Ribbon** for the print method, and **Gap** for **Sensor Type**. Tap the right arrow after each choice.
+2. On the **Sensor adjustment** screen, tap **Start** and follow the prompts. SATO calls for a bare section of backing over the sensor. Peel a tag off the backing and position the backing so the black mark is clear of the sensor. Close the cover to run the adjustment. Once you see **Complete**, put the roll back in its normal printing position and continue.
+3. Set **Label Waste Prevention** to **Off**. Continue to **Final Check**, tap **Apply**, then tap the checkmark to finish.
+4. Return to the **Offline** screen and tap **FEED**. Check that the tags move straight and stop at the gap. Then tap **GO ONLINE** so the printer is ready for MountMonitor.
+
+<div style={{ maxWidth: "429px", margin: "24px auto" }}>
+  <img src="/images/tag-printing/sato-offline-screen.png" alt="SATO Offline screen with Settings, Feed, and Go Online buttons." width="429" height="243" style={{ width: "100%", height: "auto", display: "block", borderRadius: "8px" }} />
+</div>
+
+[SATO Media Startup walkthrough](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-DEC32B72-F2A9-4443-8249-FC5D9FD4B0B8.html) · [SATO Online and Offline screens](https://www.manual.sato-global.com/printer/ct4-lx/main/main_GUID-A03F83EA-21AF-4807-9303-494E9DAC623E.html)
 
 ## Connect the printer in MountMonitor
 
@@ -89,7 +115,7 @@ Open a job and select **Tags**. Print one tag and check that the text and QR cod
 
 ## Switch to 4 × 2 inch location labels
 
-Load the shorter roll and run **Settings → Tools → Media Startup** again. On a **203 dpi** CT4-LX, keep **Label Width** at **812 dots** and change **Label Length** to **406 dots**. Run **Feed** to check alignment, then return the printer to online mode. When you switch back to 4 × 4 tags, set the length back to **812 dots**. [Print location tags](/tags-and-printing/print-location-tags)
+Load the shorter roll. On a **203 dpi** CT4-LX, open **Settings → Printing**, keep **Label Width** at **812 dots**, and change **Label Length** to **406 dots**. Then [run Media Startup](#run-media-startup) and check the feed. When you switch back to 4 × 4 tags, set the length back to **812 dots**, run Media Startup, and check the feed again. [Print location tags](/tags-and-printing/print-location-tags)
 
 ## If the printer stops connecting
 
