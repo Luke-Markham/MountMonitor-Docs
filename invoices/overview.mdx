@@ -1,30 +1,60 @@
 ---
-title: "Invoices"
-description: "Understand how an invoice reflects the work, payments, and balance on a job."
-status: "placeholder"
+title: "Overview"
+description: ""
+status: "draft"
 sidebarTitle: "Overview"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Every job has an invoice that shows the work, what the client has paid, and what they still owe. Open the job and select **Invoice**. From there, you can add a note, email the invoice, download a PDF, or print a copy.
 
-## Planned topics
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/invoices/open-invoice.jpg" alt="Job 280 with the Invoice button at the bottom of the job." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 935 774 L 856 831" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 935 774 L 856 831" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 873.7 828.1 L 856 831 L 864.3 815.2" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 873.7 828.1 L 856 831 L 864.3 815.2" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- Explain the relationship between a job and its invoice.
-- Identify mount/service charges, discounts, tax, processing fees, payments, and remaining balance.
-- Choose between sending an invoice, printing/downloading it, and adjusting invoice display settings.
-- Distinguish requesting payment with an invoice from taking or recording a payment.
+## Where clients get their invoice
 
-## Guides in this section
+Clients can open their invoice at any time from the job's three-dot menu in the **Client Portal**. They choose **View Invoice** to see the latest version. The automatic welcome email for a new job also includes the invoice as a PDF when email updates are on for that client. You can email a fresh copy from the job whenever you need to.
 
-- [Send an invoice](/invoices/send-an-invoice)
-- [Print or download an invoice](/invoices/print-or-download-an-invoice)
-- [Customize invoices](/invoices/customize-invoices)
-- [Set your shop’s tax rate](/invoices/set-your-tax-rate)
+With MountMonitor Payments turned on, an invoice with a balance due has a **Pay Now** button. It takes the client to the Client Portal to pay online. The portal also has its own **Pay Now** button for open balances.
 
-## Related guides
+[Send an invoice](/invoices/send-an-invoice) · [Set up MountMonitor Payments](/payments/set-up-payments)
 
-- [Send an invoice](/invoices/send-an-invoice)
-- [Print or download an invoice](/invoices/print-or-download-an-invoice)
-- [Payments](/payments/overview)
+## See payments on the invoice
+
+After you take or record a payment on the job, reopen the invoice to see it under **Payments Received**. The list shows the payment type, date, method, and amount. Check **Remaining Balance** to see what the client still owes.
+
+### After a deposit
+
+Job #280 shows a $625.00 deposit and a remaining balance of $728.13. The client can use **Pay Now** to pay online.
+
+<div style={{ maxWidth: "620px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/invoices/deposit.png" alt="Invoice for job 280 stamped Deposit Received, with a $625 deposit, a $728.13 remaining balance, and a Pay Now button." style={{ width: "100%", display: "block", borderRadius: "10px", border: "1px solid #d1d5db" }} />
+</div>
+
+### After the final payment
+
+The same invoice now lists the deposit and the $728.13 final payment. It shows a $0.00 balance and the **Paid in Full** stamp.
+
+<div style={{ maxWidth: "620px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/invoices/paid.png" alt="Invoice for job 280 stamped Paid in Full, showing the $625 deposit and $728.13 final payment with a zero balance." style={{ width: "100%", display: "block", borderRadius: "10px", border: "1px solid #d1d5db" }} />
+</div>
+
+<Tip>
+An emailed or downloaded PDF shows the invoice as it looked when you got that copy. Open the job or the Client Portal to see the current balance.
+</Tip>
+
+## What would you like to do?
+
+| Task | Guide |
+| --- | --- |
+| Email a copy to a client | [Send an invoice](/invoices/send-an-invoice) |
+| Save a PDF or hand the client a copy | [Print or download an invoice](/invoices/print-or-download-an-invoice) |
+| Add a note, payment instructions, or a portal QR code | [Customize invoices](/invoices/customize-invoices) |
+| Change the default tax rate for new jobs | [Set your shop’s tax rate](/invoices/set-your-tax-rate) |
+| Take or record a deposit or final payment | [Take a payment](/payments/record-a-payment) |

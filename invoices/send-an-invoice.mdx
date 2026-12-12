@@ -1,23 +1,34 @@
 ---
 title: "Send an invoice"
-description: "Email the correct invoice to a client from their job."
-status: "placeholder"
+description: "Email a PDF copy of the invoice to the client on a job."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+You can email the invoice straight from the job. MountMonitor sends the client a PDF copy with the work, payments, and balance shown at the time you send it.
 
-## Planned topics
+## Email an invoice from a job
 
-- Open the invoice from a job or use the invoice action on the jobs board.
-- Check the client email, charges, notes, payments and amount due before sending.
-- Explain the emailed invoice and portal access/payment link when supported.
-- Find the send outcome and communication record and handle missing or incorrect contact details.
+1. Open the job and select **Invoice** at the bottom.
+2. Check the bill-to details, charges, payments, and balance. To add a note for the client, select **Edit Notes**.
+3. Select **Email Invoice**. MountMonitor sends it to the email address on the client's record.
+4. Look for **Invoice sent!**. You can check the job's **Communications** tab for the MountMonitor invoice email.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/invoices/invoice-toolbar.jpg" alt="Invoice preview for job 280 with the Email Invoice button highlighted in the toolbar." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 765 113 L 673 62" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 765 113 L 673 62" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 683.1 76.8 L 673 62 L 690.9 62.8" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 683.1 76.8 L 673 62 L 690.9 62.8" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Invoices](/invoices/overview)
-- [Request an online payment](/payments/request-an-online-payment)
-- [Check whether a message was delivered](/messages/check-message-delivery)
-- [Update a job](/jobs/update-a-job)
+If **Email Invoice** is missing, check that the client has an email address saved. If the invoice is still loading, wait for the preview to appear.
+
+When MountMonitor Payments is on and there is a balance due, the PDF includes **Pay Now**. The client can select it to open the payment screen in the Client Portal. [Request an online payment](/payments/request-an-online-payment)
+
+## Include an invoice in the welcome email
+
+In **Settings → Client Portal**, look for **Automatically email clients for new jobs & stage updates**. When a client's email preferences allow the welcome email, MountMonitor sends it when you create their job and attaches the invoice. The client needs an email address on file.
+
+The welcome email also gives the client access to their portal. They can open the job menu and select **View Invoice** to see the latest invoice whenever they need it. [Set up automatic client updates](/messages/set-up-automatic-updates)
