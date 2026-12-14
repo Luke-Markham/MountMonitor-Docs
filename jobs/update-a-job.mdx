@@ -1,25 +1,61 @@
 ---
 title: "Update a job"
-description: "Change job details and save work already on the books."
-status: "placeholder"
+description: "Change details for the whole job or just one mount or service."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+If a client calls to switch a shoulder mount from a left turn to a right turn, edit their original job. The job number, payments, and history stay together.
 
-## Planned topics
+## Open the job for editing
 
-- Open Edit Job and update priority, shipping, identifiers, and other job details.
-- Add, duplicate, reorder, or remove mounts and services, linking to detailed guides.
-- Explain saved changes, edit restrictions on Closed jobs, and automatic payment-plan or accounting restrictions.
-- Recognize a job changed by another person while editing and verify the final saved record.
+1. On the **Jobs** board, [find the job](/jobs/find-and-filter-jobs) by job number or last name.
+2. Open the three-dot menu at the right of the row and select **Edit Job**. If you already have the job open, select **Edit Job** at the bottom.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/job-management/open-edit-job.png" alt="The three-dot menu beside Job 2 on the Jobs board, with Edit Job at the top." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1133 658 L 1212 714 M 1192.9 711.5 L 1212 714 L 1203.3 696.8" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1133 658 L 1212 714 M 1192.9 711.5 L 1212 714 L 1203.3 696.8" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Understand jobs](/jobs/overview)
-- [Change the client on a job](/jobs/change-the-client-on-a-job)
-- [Close or reopen a job](/jobs/close-or-reopen-a-job)
-- [Check job history](/jobs/check-job-history)
-- [Edit several mounts or services together](/mounts-and-services/edit-several-items)
-- [Understand deposits, part payments, and final payments](/payments/understand-deposits-and-balances)
+If the job is **Closed**, [reopen it](/jobs/close-or-reopen-a-job) before changing the work.
+
+## Change the details
+
+1. For a change to the whole job, use **Details** at the top. You can change **Shipping**, set a **Priority**, or [add a job tag](/jobs/organize-jobs-with-tags).
+2. For a change to one animal, find it under **Mounts & Services**. Check the **Mount ID**, then select the arrow on the right to open that mount.
+3. Change the field you need. For example, open **Direction** and select **Right**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/job-management/change-direction.png" alt="Direction on mount M1 shows Left selected and Right available in the list." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 290 629 L 201 664 M 213.5 649.4 L 201 664 L 220.1 666.2" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 290 629 L 201 664 M 213.5 649.4 L 201 664 L 220.1 666.2" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+4. Select **Collapse** to fold the item back up. You can still make other changes before saving.
+5. If you changed the work or the price, check the job total, deposit, and remaining balance. Select **Update Job**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/job-management/save-job.png" alt="Alex Taylor’s job with the updated mount folded up and Update Job available at the bottom right." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1246 791 L 1307 832 M 1287.9 830.0 L 1307 832 L 1297.9 815.0" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1246 791 L 1307 832 M 1287.9 830.0 L 1307 832 L 1297.9 815.0" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+When you see **Job successfully updated!**, open the job and check **Details** or **Mounts/Services**. For the previous value, [check job history](/jobs/check-job-history).
+
+## Add or rearrange work
+
+- Use **Add Item** to [add a mount](/mounts-and-services/add-a-mount) or [add a service](/mounts-and-services/add-a-service).
+- Drag the dotted handle on the left to change the order. Linked services move with their mount.
+- To remove an item, check its name and ID before selecting the trash icon on its row. Select **Delete** in the **Delete Item** window. Check any linked services and the new total before selecting **Update Job**.
+
+## If you see a warning or a locked field
+
+- **Job was updated in another window or tab.** Saving your copy can overwrite the newer details. Make a note of your edits, select **Cancel**, then reopen the job. Check **History** and reapply only the changes you still need. Follow the same steps if the warning names a team member or QuickBooks.
+- **Payment Status is locked.** A [payment plan](/payments/manage-a-payment-plan) controls this field. Check the remaining installments if the total changes.
+- **The QuickBooks switch is locked.** Once you sync a job, you can’t turn off syncing for that job here. If you’re syncing it for the first time, check that the client has already synced.

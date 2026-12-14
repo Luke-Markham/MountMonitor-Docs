@@ -1,22 +1,68 @@
 ---
-title: "Add a client"
-description: "Create a client record before or while recording their first job."
-status: "placeholder"
+title: "Create a client"
+description: "Save contact details, billing currency, and message preferences before you start a job."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Create one record for each client. When they bring in another animal, select their name on the new job to keep their work together.
 
-## Planned topics
+Already filling out a job? [**Add the client without leaving the job form**](/clients/quick-create-a-client).
 
-- Create a client from the client list or from the job form.
-- Enter name, company where relevant, phone, email, address, and identifiers.
-- Review currency, tags, priority, and notification preferences.
-- Use duplicate/reconciliation prompts where available and confirm the new client record.
+## Check for an existing client
 
-## Related guides
+1. Open **Clients** and search by last name, phone number, or email address.
+2. If you find the client, open their record to check the details. If you don’t find them, select **New Client**.
 
-- [Understand client records](/clients/overview)
-- [Create a job](/jobs/create-a-job)
-- [Update client details and preferences](/clients/update-a-client)
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/search-clients.png" alt="A search for Reed on the Clients board returns no results. New Client is at the top." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 522 74 L 434 49 M 452.8 45.0 L 434 49 L 447.9 62.3" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 522 74 L 434 49 M 452.8 45.0 L 434 49 L 447.9 62.3" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+## Enter the client’s details
+
+1. Enter **First Name** and **Last Name**. Use at least two characters for each name. If the client represents a business, enter the business name in **Company**.
+2. Check **Country** before entering the address. Changing the country resets the address fields.
+3. Enter a **Phone** number, an **Email** address, or both. You need at least one to save. Check the spelling and number with the client so messages reach the right person.
+4. Enter the address if needed and check **Currency**. Choose the currency you’ll use to bill this client.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/new-client.png" alt="Morgan Reed’s contact details, address, billing currency, ID fields, and automated message settings on the new client form." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+To record a license or other ID, choose **Id Type** and enter the number in **ID**. Select **Add Id** for another one. You can [manage the ID types on your list](/shop-setup/manage-dropdown-lists) in **Settings → Job Form → Lists**.
+
+Use [**Tags**](/clients/organize-clients-with-tags) to group clients you’ll want to find together. For instructions that apply every time this client visits, use **Notes**.
+
+## Choose how the client gets updates
+
+Set **Automated Emails** and **Automated SMS** separately. SMS means text messages.
+
+| Option | What it does |
+| --- | --- |
+| **General** | Follows your shop’s settings under **Settings → Client Portal**. |
+| **Always** | Turns on automatic updates for this client for that method. |
+| **Never** | Turns off automatic updates for this client for that method. |
+
+Here, Morgan follows the shop’s settings for both methods. If a client asks you to stop sending automatic texts, change just **Automated SMS** to **Never**.
+
+## Save the client
+
+1. Add any **Notes** or **Files/Images** you want to keep with the client. Instructions about a particular mount belong on that mount.
+2. Select **Create Client**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/contact-options.png" alt="Both message preferences set to General, a note about pickup, and Create Client at the bottom right." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1189 792 L 1271 850 M 1251.9 847.5 L 1271 850 L 1262.3 832.8" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1189 792 L 1271 850 M 1251.9 847.5 L 1271 850 L 1262.3 832.8" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+Once you see the confirmation, you can find the client under **Clients**. When you’re ready to [create a job](/jobs/create-a-job), search for the client’s last name in **Client**.
+
+## If you see a possible match
+
+Compare the phone number and email address. If the details match, select **Open this client** to check their existing record. If the form says the first and last name already exist, search **Clients** again before adding anyone else.

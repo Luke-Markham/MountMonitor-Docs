@@ -1,25 +1,58 @@
 ---
 title: "Update several jobs at once"
-description: "Apply the same tag or stage change to a selected group of jobs."
-status: "placeholder"
+description: "Tag a group of jobs or move mounts to a new stage across several jobs on the Jobs board."
+status: "draft"
 ---
 
+Use **Bulk Actions** when the work spans more than one job number. For several mounts on a single job, [use Bulk Edit inside that job](/mounts-and-services/edit-several-items).
+
+## Select the jobs
+
+1. On the **Jobs** board, [filter the list](/jobs/find-and-filter-jobs) to narrow it down. For example, filter by **Salting** to find jobs with mounts at that stage.
+2. Check the box beside each job you want to include. The checkbox at the top selects the jobs on the current page.
+3. Check the count beside **Bulk Actions**, then select **Bulk Actions → Bulk edit**. On a phone, select **Bulk edit** above the jobs.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/job-management/jobs-bulk-actions.png" alt="Jobs 5 and 4 are checked. Bulk Actions shows a count of two, and its menu includes Bulk edit." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 672 168 L 587 97 M 605.8 101.0 L 587 97 L 594.3 114.8" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 672 168 L 587 97 M 605.8 101.0 L 587 97 L 594.3 114.8" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+Choose one change at a time. If a pending booking has no checkbox, it needs to become a job before you can include it.
+
+## Move mounts to a new stage
+
+A job can contain mounts at different stages. Filtering the board finds whole jobs, so use **From (optional)** to narrow the change to the right mounts.
+
+1. Under **Stages**, choose the current stage in **From (optional)**. Leave it blank only if you want to move every mount on the selected jobs.
+2. Choose **To stage**. In this example, only mounts at **Salting** move to **Tanning**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/job-management/jobs-stage-filter.png" alt="The two selected jobs will only have mounts at Salting moved to Tanning." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 650 502 L 532 502 M 549.0 493.0 L 532 502 L 549.0 511.0" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 650 502 L 532 502 M 549.0 493.0 L 532 502 L 549.0 511.0" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
 <Note>
-This guide is being written. The topics below show what it will cover.
+A stage change can send [automatic client updates](/mounts-and-services/update-mount-stages#what-happens-when-you-save). Moving the last mount on a job to the final stage closes that job. Check that the client has picked it up or received it before choosing that stage.
 </Note>
 
-## Planned topics
+3. Check the two stages, then select **Update**. The confirmation tells you how many mounts changed. Open a job and check **Mounts/Services** to see the result.
 
-- Filter first, select the intended jobs, and check the selected count.
-- Add or remove tags in bulk.
-- Update mount stages across jobs, optionally limiting changes to mounts at a selected From stage.
-- Explain stage updates versus job tags and the Active/Closed conversion rules.
-- Check saved results and explain bulk job-card printing.
+## Add or remove job tags
 
-## Related guides
+1. Under **Tags**, select the [job tag](/jobs/organize-jobs-with-tags) you want to change, such as the name of an outfitter.
+2. Choose **Add Tags** or **Remove Tags**.
+3. Check the selected count and select **Update**. Filter by the tag to check the results.
 
-- [Understand jobs](/jobs/overview)
-- [Find and filter jobs](/jobs/find-and-filter-jobs)
-- [Close or reopen a job](/jobs/close-or-reopen-a-job)
-- [Update mount stages](/mounts-and-services/update-mount-stages)
-- [Print job cards](/jobs/print-job-cards)
+**Active** and **Closed** control whether you can edit a job. Adding **Closed** or removing **Active** closes it. Adding **Active** or removing **Closed** reopens it and counts toward your [active job limit](/jobs/close-or-reopen-a-job). Use a custom tag to group jobs without changing their status.
+
+## Other things you can do with the selection
+
+- If you see **Parts Location**, choose a starting location to limit which parts move. Choose the destination, check the part count, then select **Update**. Leaving **From (optional)** blank includes every part on the selected jobs.
+- For a paper copy of each job, select [**Print Job Cards**](/jobs/print-job-cards) in the **Bulk edit** window.
+- To collect one payment for the group, use [**Bulk Actions → Take payment**](/payments/split-a-payment-across-jobs) on the board.

@@ -128,6 +128,7 @@
             "pages": [
               "clients/overview",
               "clients/add-a-client",
+              "clients/quick-create-a-client",
               "clients/find-clients-and-their-jobs",
               "clients/update-a-client",
               "clients/add-client-notes-and-files",

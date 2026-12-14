@@ -1,30 +1,196 @@
 ---
 title: "Create a job"
-description: "Record new work for an existing or new client."
-status: "placeholder"
+description: "Choose a client, record the work they’ve brought in, and set the price and payment status."
+status: "draft"
 ---
 
+A whitetail shoulder mount and detachable antlers can share one job number, invoice, and balance. Enter each as a separate item so you can price them individually.
+
 <Note>
-This guide is being written. The topics below show what it will cover.
+These screenshots show the default job form on **Standard**. Your form may look different depending on your plan, shop settings, and team permissions.
+
+If you can edit settings, open **Settings → Job Form** on any plan. Use [**Sections**](/shop-setup/customize-the-job-form) to choose what appears by default, [**Lists**](/shop-setup/manage-dropdown-lists) to change dropdown choices, and [**Tags**](/tagging/manage-tag-lists) to manage your tags.
+
+On **Pro** and **Master**, we can customize the form further. [Tell support which fields you’d like to change](mailto:contact@mountmonitor.com).
 </Note>
 
-Creating your first job? Start with the [Quickstart draft](/quickstart) for one client and one mount.
+Taking in your first mount? [Quickstart: your first job](/quickstart) walks you through one whitetail from start to finish.
 
-## Planned topics
+## Start with the client
 
-- Choose a client or add one while creating the job.
-- Add mounts and services and review prices, deposit requirements, and payment status.
-- Add identifiers, priority, shipping information, notes, and documents when relevant.
-- Save the job, confirm its number, and explain follow-up options for payments, tags, contracts, and client notifications.
+1. On the **Jobs** board, select **New Job**, or open **New Job** from the sidebar.
+2. If you use a template, choose it under **Select a job template** first. Create templates for repeat work in **Settings → Job Templates**.
+3. In **Client**, enter the client’s last name and select their record. If they’re new, [add them from the job form](/clients/quick-create-a-client).
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/existing-client.png" alt="Searching for Taylor shows the existing record Taylor, Alex above the option to create a client." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 339 239 L 240 206 M 259.0 202.8 L 240 206 L 253.3 219.9" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 339 239 L 240 206 M 259.0 202.8 L 240 206 L 253.3 219.9" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Understand jobs](/jobs/overview)
-- [Add a client](/clients/add-a-client)
-- [Add a mount to a job](/mounts-and-services/add-a-mount)
-- [Add a service to a job](/mounts-and-services/add-a-service)
-- [Print or reprint mount and part tags](/tags-and-printing/print-mount-tags)
-- [Build and update your price list](/shop-setup/price-list)
-- [Create and manage job templates](/shop-setup/job-templates)
-- [Understand deposits, part payments, and final payments](/payments/understand-deposits-and-balances)
-- [Payments](/payments/overview)
+## Fill in the job details
+
+The fields under **Details** apply to the whole job. A red star marks a required field. Add at least one mount or service before saving.
+
+| Field | What to enter |
+| --- | --- |
+| **Tags** | Keep **Active** while work is underway. [**Closed**](/jobs/close-or-reopen-a-job) makes a job read-only. To [group jobs by outfitter](/jobs/organize-jobs-with-tags), select **Add Tag**. Choose a tag or type a name like **Fisher Ranch**, select **+ Create**, then **Create**. |
+| **Shipping** | Choose how the client will receive the work, such as pickup or delivery. Type a new option and select **+ Create** to save it for next time. |
+| **Priority** | Choose **1** through **4** or leave it blank. Your shop decides what each number means. For example, use **1** for rush jobs, then [filter the Jobs board](/jobs/find-and-filter-jobs) by **Priority → 1**. |
+| **Payment Status** | [Choose a status](#choose-the-payment-status) now or return here after pricing the work. |
+| **Include Tax** | Select this to apply [your shop’s tax rate](/invoices/set-your-tax-rate). To change the default for new jobs, use **Tax on** under [**Sections**](/shop-setup/customize-the-job-form#set-defaults-for-new-jobs). |
+
+<Tip>
+Tags apply where you add them. A [client tag](/clients/organize-clients-with-tags) stays on the client. If only one mount or service is part of a promotion, [tag that item](/mounts-and-services/organize-mounts-with-tags) inside its own section.
+</Tip>
+
+## Choose the payment status
+
+Open **Payment Status** under **Details**. For example, if you’ve asked for a &#36;450 deposit and the client will pay later, choose **Awaiting Deposit**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/statuses.png" alt="The Payment Status list offers Unpaid, Awaiting Deposit, Deposit Received, and Paid in Full." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+| What’s happening today | Choose |
+| --- | --- |
+| No payment today and no deposit required. | **Unpaid**. Leave the deposit fields blank. |
+| You’re waiting for the deposit. | **Awaiting Deposit**. Enter the deposit on the mount or service. |
+| You’re taking the deposit now or you’ve already received it. | **Deposit Received**. Enter the deposit on the mount or service. |
+| The client is paying the full amount or has already paid in full. | **Paid in Full**. Clear any deposits on the items. |
+
+Selecting a status doesn’t charge the client. When the payment window opens, [take a card payment with MountMonitor Payments or log a payment you’ve received](/payments/record-a-payment). If you charged the card elsewhere, turn **Charge Card** off before logging it.
+
+Taking a part payment without a deposit? Save the job as **Unpaid**, then [take the payment on the job](/payments/record-a-payment). You’ll see **Partially Paid** on the saved job while there’s still a balance.
+
+For scheduled installments, [set up a payment plan](#include-a-record-contract-or-payment-plan) before saving. The plan controls **Payment Status**.
+
+## Add a mount
+
+Under **Mounts & Services**, select **Add Item → Mount**. If the client only needs a service, [add a service](#add-a-service) instead.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/selected-client.png" alt="Taylor, Alex selected on the job with Add Item under Mounts and Services." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1187 494 L 1270 550 M 1250.9 548.0 L 1270 550 L 1260.9 533.0" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1187 494 L 1270 550 M 1250.9 548.0 L 1270 550 L 1260.9 533.0" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+1. Check the **Mount ID**. Give each animal its own ID, such as **M1** and **M2**, even if both are whitetails.
+2. Choose **Species** and **Mount Type**. Record **Condition** and the client’s choices for **Main Pose**, **Sub Pose**, **Direction**, and **Degrees** where they apply.
+3. Select **Measurements** to [record the animal’s measurements](/mounts-and-services/record-instructions-and-photos#enter-measurements). If the checkbox is missing, [add measurement fields for that mount type](/shop-setup/mount-types#add-measurement-fields).
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/mount-fields.png" alt="Mount M1 with White-tailed Deer Buck, Shoulder, Semi Sneak, Left, and the starting stage Acquisition selected." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+### Enter dates, stage, and location
+
+1. Enter **Harvest Date** if you know it. Use **Estimated Completed Date** for [when you expect to finish this mount](/mounts-and-services/set-estimated-completion-dates).
+2. Check **Stage**. New mounts start at the first [stage in your shop’s list](/shop-setup/stages). Choose a different stage if the work is already underway.
+3. Choose the **Location** where you put the mount. If another list opens, keep choosing until you reach the exact spot, such as a shelf in the freezer.
+
+On **Pro** and **Master**, you can track the cape in the freezer and the antlers on a rack under one Mount ID. Select **Multiple Parts**, then **Add Part** for each piece. Choose a **Part** and **Location** for each, then select **Confirm**.
+
+### Set the price and deposit
+
+A matching [price list entry](/shop-setup/price-list) can fill in the price, deposit, and estimated completion date. You can also enter them directly on the job.
+
+1. Check **Price**. If you charge by length or area, select [**Charge By Unit**](/price-list/add-a-mount-price#charge-by-unit) and enter the rate and measurement.
+2. Enter any **Discount** you’ve agreed on.
+3. If you require a **Deposit**, check the button beside the amount. With **%** selected, enter **50** for half the price. Select **%** to switch to a fixed amount.
+4. Check the amount below the percentage. On a &#36;900 shoulder mount, 50% comes to &#36;450.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/price-location.png" alt="Freezer selected as the location with a $900 price and a 50% deposit calculated as $450." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1053 624 L 960 590 M 979.1 587.4 L 960 590 L 972.9 604.3" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1053 624 L 960 590 M 979.1 587.4 L 960 590 L 972.9 604.3" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+### Add tags, materials, and instructions
+
+- Use **Tags** for a group such as **Winter Whitetails**.
+- On **Standard, Pro, and Master**, use **Materials** to [record supplies](/inventory/materials-on-jobs). Saving the job deducts those quantities from stock.
+- Use **Notes** for instructions like “Ears forward. Keep the scar above the left eye.”
+- Add [reference photos](/mounts-and-services/record-instructions-and-photos#add-notes-and-photos) under **Images**. Clients can see them in the Client Portal. Put internal photos under **Notes & Documents** on the job.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/notes.png" alt="The mount notes say to keep the ears forward and the scar above the left eye. Collapse is below the notes and images." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1200 676 L 1294 649 M 1280.1 662.3 L 1294 649 L 1275.2 645.0" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1200 676 L 1294 649 M 1280.1 662.3 L 1294 649 L 1275.2 645.0" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+Select **Collapse** to fold up the mount without losing your entries. For another animal, select [**Add Item → Mount**](/mounts-and-services/add-a-mount) again.
+
+## Add a service
+
+1. Under **Mounts & Services**, select **Add Item → Service**.
+2. Choose the **Service**. To [link the service to an animal](/mounts-and-services/add-a-service#link-the-service-to-a-mount), select its ID in **Link to Mount**. For a standalone service, skip this step.
+3. Check the **Price**, **Discount**, and **Deposit** for the service. Use [**Charge by unit**](/price-list/add-a-service-price#charge-by-unit) if you price it by length or area.
+4. Add any **Tags**, **Notes**, and **Images** for this service. Clients can see service images in the Client Portal.
+5. On **Standard, Pro, and Master**, record any supplies you used under **Materials**.
+6. Select **Collapse**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/service-detail.png" alt="Detachable Antlers linked to White-tailed Deer Buck M1, adding $150 for a total of $1,050." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1008 270 L 914 311 M 926.0 296.0 L 914 311 L 933.2 312.4" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1008 270 L 914 311 M 926.0 296.0 L 914 311 L 933.2 312.4" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+Linking **Detachable Antlers** to **M1** adds &#36;150 to the &#36;900 shoulder mount. The total is &#36;1,050 before tax. With no deposit on the service, the requested deposit stays at &#36;450.
+
+<Tip>
+To change several items, select [**Bulk Edit**](/mounts-and-services/edit-several-items) below the list. Choose **All Items**, **Mounts**, or **Services**, enter the changes, then select **Confirm**. A fixed discount applies to each eligible item.
+</Tip>
+
+## Include a record, contract, or payment plan
+
+Below the items, use [**Notes & Documents**](/jobs/add-notes-and-files) for the whole job. Enter general instructions in **Notes** and put internal files, such as permits, in **Files/Images**.
+
+You can turn these sections on in [**Settings → Job Form → Sections**](/shop-setup/customize-the-job-form).
+
+| Section | When to use it |
+| --- | --- |
+| **Wildlife Record** | Turn it on for this job to collect harvest and license details. Select **Preview** to check the record. Its name can vary by state. |
+| **Contract** | Choose a template or check the one your shop starts with. Select **Preview** to read the agreement before asking the client to sign. |
+| **Payment Plan** | On **Standard, Pro, and Master** with [MountMonitor Payments connected](/payments/set-up-payments), [set the installment schedule](/payments/create-a-payment-plan) before creating the job. Include the first payment in the schedule and leave the separate deposit fields blank. |
+
+## Save and find the job
+
+1. Check the client, items, total, tax, deposit, and **Payment Status**. If you use QuickBooks, check **Sync to QuickBooks**. The client must be synced first.
+2. Check the client’s [contact details and update preferences](/clients/add-a-client#choose-how-the-client-gets-updates). Creating a job can send a welcome email or text with a Client Portal link. The welcome email can also include the invoice.
+3. Select **Create Job**. Complete any payment prompt and wait for the green confirmation. Follow any prompts to collect signatures.
+4. Select the job number in the confirmation, or [find it on the Jobs board](/jobs/find-and-filter-jobs).
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/intake/two-success.png" alt="The green confirmation links to job 3 with one mount and one service." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 875 778 L 964 828 M 944.8 827.5 L 964 828 L 953.6 811.8" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 875 778 L 964 828 M 944.8 827.5 L 964 828 L 953.6 811.8" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+Open **Mounts/Services** to check the work and **Billing** to see what’s been paid and what’s still due. On **Pro** and **Master**, you can [print mount and part tags](/tags-and-printing/print-mount-tags) with a connected tag printer.
+
+### Save a draft and finish later
+
+If **Save Job Progress?** appears when you leave the form, select **Yes, save draft**. Return to **New Job** in the same browser on the same device. Under **Resume Job?**, select **Load job**. **Start new job** discards the draft.
+
+Drafts don’t keep files or photos. Attach them again before selecting **Create Job**.
+
+## If you can’t save
+
+- **New Job is unavailable.** Ask the account owner to check your permission to create jobs and the shop’s [active job limit](/jobs/close-or-reopen-a-job).
+- **A field is missing or locked.** Check the shop’s **Job Form** settings and your team permissions. Pricing fields can be hidden, and payment plans control the payment status.
+- **A required field is missing.** Expand each item and check the fields marked with a red star. For a mount, check the last **Location** list as well.
+- **Invalid Payment Status** or **Payment Log Required** appears. Check the deposit on each item against the [payment status](#choose-the-payment-status) you chose.
+- **A card payment went through but you didn’t see a job number.** Check the **Jobs** board and [check the payment](/payments/troubleshoot-a-payment) before trying again to avoid charging the client twice.

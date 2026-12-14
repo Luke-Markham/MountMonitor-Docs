@@ -1,26 +1,48 @@
 ---
 title: "Update mount stages"
-description: "Record where each mount is in your shop workflow."
-status: "placeholder"
+description: "Keep track of where each mount is in your shop’s workflow, from intake through pickup or delivery."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Each mount has its own stage. If the cape for one whitetail is at the tannery while another is ready to mount, you can show both on the same job. Services don’t have a stage.
 
-## Planned topics
+## Change one mount’s stage
 
-- Choose Stage on a mount and save the change.
-- Update several mounts within a job or across jobs.
-- Explain completed stages, recorded completion dates, and the difference from closing the job.
-- Explain how configured stage updates may notify clients.
-- Connect manual stages with forward-only location automation.
+If your shop sends automatic updates, saving a stage change can send the client an email or text.
 
-## Related guides
+1. Open the job and select **Edit Job**.
+2. Under **Mounts & Services**, check the **Mount ID** and expand the mount you’re working on.
+3. Open **Stage** and select the new stage. For example, choose **Skinning** when you start skinning the animal.
 
-- [Understand mounts and services](/mounts-and-services/overview)
-- [Close or reopen a job](/jobs/close-or-reopen-a-job)
-- [Update several jobs at once](/jobs/update-several-jobs)
-- [Set up location automation](/parts-and-locations/set-up-location-automation)
-- [Stages](/shop-setup/stages)
-- [Set up automatic client updates](/messages/set-up-automatic-updates)
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/job-management/choose-stage.png" alt="The Stage list shows Acquisition checked and Skinning directly below it." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 354 459 L 241 427 M 259.8 423.0 L 241 427 L 254.9 440.3" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 354 459 L 241 427 M 259.8 423.0 L 241 427 L 254.9 440.3" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+4. Select **Update Job**. Open **Mounts/Services** to check the stage beside each Mount ID.
+
+Your stage names and colors come from [**Settings → Stages**](/shop-setup/stages). If the shop renamed or removed a stage, choose the current name for any mount still showing the old one.
+
+## Change several mounts
+
+- **On one job**, use [Bulk Edit → Mounts](/mounts-and-services/edit-several-items) below the items in **Edit Job**.
+- **Across jobs**, select the jobs on the **Jobs** board and use [Bulk Actions → Bulk edit](/jobs/update-several-jobs).
+
+In either place, use **From (optional)** to move only the mounts at a particular stage. Leave it blank to move every mount in the group.
+
+## What happens when you save
+
+**Client updates.** The stage and the client’s message settings determine which updates go out. Open **Communications** on the job to check the messages.
+
+**Completion.** Keep work that’s ready but still in the shop at a stage such as **Ready for Pickup**. Use the [final stage](/shop-setup/stages#understand-the-final-stage) once the mount has been picked up or delivered. MountMonitor records the completion date for that mount. When the last mount reaches the final stage, the job closes. Moving a mount back to an earlier stage clears its completion date.
+
+**Payment.** Check **Billing** for any balance due. Moving a mount to the final stage doesn’t collect a payment. [Take a payment](/payments/record-a-payment) if the client still owes money.
+
+## If a stage changed unexpectedly
+
+A scan into a location with a stage rule can move a mount forward. For example, scanning a cape into a location set to **Tanning** can advance the mount to **Tanning**. Moving it back won’t undo the stage change.
+
+[Check the job history](/jobs/check-job-history), then correct **Stage** in **Edit Job** if needed. If the job has already closed, [reopen it](/jobs/close-or-reopen-a-job) first.

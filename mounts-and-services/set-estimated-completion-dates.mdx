@@ -1,23 +1,48 @@
 ---
 title: "Set estimated completion dates"
-description: "Record when a mount is expected to be finished."
-status: "placeholder"
+description: "Give each mount its own target date or set the same date for several mounts on a job."
+status: "draft"
 sidebarTitle: "Estimated completion dates"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+A client’s shoulder mount and European mount can have different turnaround times. Set the estimate on each mount so you can check both dates when the client calls.
 
-## Planned topics
+## Set or change one date
 
-- Choose Estimated Completed Date for an individual mount.
-- Explain when a configured mount type or template supplies an initial estimate.
-- Change dates for several mounts in one job where supported.
-- Distinguish estimated dates from actual completion dates and explain where estimates are shown.
+1. Open the job and select **Edit Job**. Under **Mounts & Services**, expand the mount you want.
+2. Check **Species** and **Mount Type** first. Changing either can replace or clear the estimate.
+3. Open **Estimated Completed Date** beside **Harvest Date**. Use the arrows to change months, then select the day. To remove an estimate, select the **×** in the date field.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/job-management/choose-estimated-date.png" alt="The calendar under Estimated Completed Date shows July 15, 2027 selected." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1029 206 L 904 232 M 918.8 219.7 L 904 232 L 922.5 237.3" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1029 206 L 904 232 M 918.8 219.7 L 904 232 L 922.5 237.3" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Understand mounts and services](/mounts-and-services/overview)
-- [Update mount stages](/mounts-and-services/update-mount-stages)
-- [Edit several mounts or services together](/mounts-and-services/edit-several-items)
+4. Select **Update Job**. If you’re entering a new job, select **Create Job** when you’re finished.
+
+## Have MountMonitor fill in the estimate
+
+Set an estimated completion time in months when you [add a mount price](/price-list/add-a-mount-price). When the species, mount type, and currency match, MountMonitor counts forward from today. For example, six months from January 15 gives you July 15.
+
+When you start a job from a template, MountMonitor uses the current turnaround time on your price list. If there’s no matching time, you can pick a date yourself.
+
+## Give several mounts the same date
+
+In **Edit Job**, select [**Bulk Edit → Mounts**](/mounts-and-services/edit-several-items). Choose **Estimated Completion Date**, select **Confirm**, then **Update Job**. This sets the date on every mount on the job. If only one needs to change, edit it individually.
+
+## Check the saved date
+
+Open **Mounts/Services**, expand the mount, and open **Dates**. In this example, **Estimated Completed At** shows July 15, 2027. **Completed At** is still blank because the mount is in **Skinning**.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/job-management/check-estimated-date.png" alt="The Dates section shows July 15, 2027 under Estimated Completed At. Completed At is empty." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 623 609 L 522 570 M 541.1 567.7 L 522 570 L 534.6 584.5" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 623 609 L 522 570 M 541.1 567.7 L 522 570 L 534.6 584.5" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+Reaching the estimated date leaves the stage unchanged. MountMonitor records completion when you [move the mount to the final stage](/mounts-and-services/update-mount-stages).
