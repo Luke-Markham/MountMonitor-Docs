@@ -1,22 +1,31 @@
 ---
-title: "Job totals report"
-description: "Review job values, payments and outstanding balances."
-status: "placeholder"
+title: "Check job totals and balances"
+description: "Find jobs with money still owing and check how much each client has paid."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+1. Open **Reports → Financial Reports → Job Totals**.
+2. In **Date Range**, choose when you **created** the jobs. To find older balances, include earlier seasons.
+3. Search for a job number or client. Under **Filters**, narrow the results by **Currency**, **Job Tags**, **Tax** or **Payment Status**.
+4. Choose whether to **Include processing fees in totals**. Use the same choice each time you compare periods.
 
-## Planned topics
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/reports/job-totals.jpg" alt="Job Totals shows the $2,775 outstanding balance and what each client has paid." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
 
-- What each job-total column means.
-- Choose dates and available filters.
-- Compare job totals with paid and outstanding amounts.
-- Export the filtered results.
+## Read a job row
 
-## Related guides
+| Column | What to check |
+| --- | --- |
+| **Subtotal** and **Discount** | The price of the work and any reduction. |
+| **Deposit** | The deposit requested. Check **Paid** to see what you’ve received. |
+| **Total** | The job total after discounts and applicable tax, with fees according to your choice. |
+| **Paid** and **Balance** | Payments applied to the job after refunds and the amount still owing. |
 
-- [Choose a report](/reports/overview)
-- [Payments report](/reports/payment-report)
-- [Mounts and services breakdown](/reports/mounts-services-breakdown)
+For example, a job totaling $800 with a $400 deposit requested still has an $800 balance until you receive and [record the payment](/payments/record-a-payment).
+
+## Follow up on balances
+
+**Outstanding Balance** shows what’s still owing across the filtered jobs. **Collection Rate** shows how much of the total you’ve collected. **Oldest Outstanding** counts days from the last payment, or from job creation if there’s no payment yet.
+
+Open the job’s **Billing** tab before [requesting payment](/payments/request-an-online-payment). To keep the list, select **Export to CSV** or **Download PDF**.

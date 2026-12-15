@@ -1,24 +1,46 @@
 ---
 title: "Set up location automation"
-description: "Advance a mount’s stage when its parts reach a chosen location."
-status: "placeholder"
+description: "Have a scan update the mount’s stage when a part reaches the right place."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+When a cape goes to the tannery, scanning it into **Tannery** can move the mount to **Tanning**. The antlers stay on their rack. Both pieces belong to the same mount, so they share one stage.
 
-## Planned topics
+You’ll need **Pro** or **Master** and permission to update settings.
 
-- Choose the stage associated with a primary location.
-- Explain that scanning advances the mount according to stage order and does not move it backward.
-- Use a cape-at-tannery and antlers-in-freezer example to show how separately stored parts share one mount stage.
-- Explain optional Combine Parts and its confirmation before all parts become Whole.
-- Explain replacement Whole tags and check client notification consequences.
+## Choose a stage for a location
 
-## Related guides
+1. Check the order in [Settings → Stages](/shop-setup/stages). Choose a stage that makes sense for **any** part arriving at this location.
+2. Open **Settings → Locations**, select **Edit Locations** and expand the main location.
+3. Under **Location Automation**, open the stage list. It shows **No stage selected** until you choose one.
+4. Pick the stage. In **Automation Stage Change**, check the old and new stages and select **Confirm**.
+5. Select **Save Locations**. Check the stage beside the location name.
 
-- [Understand parts and locations](/parts-and-locations/overview)
-- [Update mount stages](/mounts-and-services/update-mount-stages)
-- [Split a mount into parts or restore it to Whole](/parts-and-locations/split-or-combine-parts)
-- [Print or reprint mount and part tags](/tags-and-printing/print-mount-tags)
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/tag-printing/location-print-controls.jpg" alt="Freezer Small with Cold Storage selected under Location Automation. The separate switch to combine parts is off." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 1050" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1006 105 L 1152 196 M 1141.3 179.1 L 1152 196 L 1132.1 193.9" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1006 105 L 1152 196 M 1141.3 179.1 L 1152 196 L 1132.1 193.9" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+In this example, each shelf in **Freezer Small** uses **Cold Storage**. Saving the rule leaves parts already stored there as they are. To turn the stage rule off, choose the selected stage again, check that the new value is **No stage**, confirm and save.
+
+## What happens on the next move?
+
+- **The stage only moves forward.** If **Tanning** comes after **Cold Storage**, scanning the antlers into the freezer later leaves the mount at **Tanning**. To go back, [change the stage on the job](/mounts-and-services/update-mount-stages).
+- **Your client may get an update.** If the new stage and client are set up for automatic messages, advancing the stage can send an email or text. Check **Communications** on the job.
+- **How you move a part matters.** A [scan](/parts-and-locations/scan-parts-in-and-out) or [group move from View Parts](/parts-and-locations/move-several-parts) uses the rule. Changing only **Location** in **Edit Job** leaves the stage alone.
+
+## Combine parts at the mounting bench
+
+Use the separate switch under **Location Automation** to combine a mount back into **Whole**. Turn it on for a place where the pieces come together, then select **Save Locations**.
+
+<Warning>
+Scanning just one piece can bring up **Combine Parts**. Selecting **Combine** replaces every part on that mount with one **Whole** record at the destination, even if the other parts were listed somewhere else. The old part tags stop working.
+</Warning>
+
+1. Scan a part into the location. Check the names and locations listed in **Combine Parts** against the pieces on your bench.
+2. If you’re missing a piece, select **Cancel**. The scan won’t move it. To move just the cape, [edit its location on the job](/parts-and-locations/move-parts).
+3. If all pieces are together, leave **Print a new Whole tag** selected when offered and select **Combine**.
+4. Check **Parts** on the mount. You should see **Whole** at the bench. Attach the new tag and remove the old ones. You can also [print the Whole tag from the job](/tags-and-printing/print-mount-tags#replace-a-tag).

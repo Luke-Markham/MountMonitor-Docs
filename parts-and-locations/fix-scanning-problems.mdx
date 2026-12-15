@@ -1,23 +1,46 @@
 ---
 title: "Fix problems scanning tags"
-description: "Work through an unreadable, wrong, or outdated QR tag."
-status: "placeholder"
+description: "Get the right tag to open, check whether a part moved and replace a tag that no longer works."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Start with the job. Open **Mounts/Services**, expand the mount and check **Parts**. If the right piece already shows the new location, the move went through. If you need to put it away now, [change its location on the job](/parts-and-locations/move-parts).
 
-## Planned topics
+## The camera won’t open or read a tag
 
-- Check camera access and QR visibility.
-- Recognize part-versus-location tag mistakes.
-- Handle tags for deleted jobs, removed parts, or parts combined back into Whole.
-- Check that the destination location exists and has space where capacity restrictions apply.
-- Reprint the current tag and use a manual location choice when available.
+1. Sign in to the right shop. Part and location scanning is available on **Pro** and **Master**.
+2. If the browser blocked the camera, open the site settings for MountMonitor, allow **Camera** and reopen the page.
+3. Close any other app or tab using the camera, then try **Scan In** again. If the device has no usable rear camera, try your phone.
+4. Flatten the label, wipe off any moisture and keep the entire QR code in view. Tilt it away from glare. If the image stays blurry, move back a little or use **Switch lens** if available.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/parts-and-locations/location-scan.jpg" alt="Opening the Chest Freezer tag gives you Scan In and View Parts. Choose Scan In to scan a part." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1102 369 L 1018 434 M 1037.6 429.9 L 1018 434 L 1026.9 416.1" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1102 369 L 1018 434 M 1037.6 429.9 L 1018 434 L 1026.9 416.1" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Understand parts and locations](/parts-and-locations/overview)
-- [Print or reprint mount and part tags](/tags-and-printing/print-mount-tags)
-- [Move a part to another location](/parts-and-locations/move-parts)
+## Wrong Tag Scanned
+
+Check what’s already open on your screen.
+
+- If you see the job number and part name, scan the **location tag** on the shelf, bin or rack.
+- If you see the location name, select **Scan In** and scan the **part tag** on the cape or antlers.
+- During a group move, **Scan Location Tag** needs the label at your destination.
+
+If a freezer has shelves, open the exact shelf. The freezer’s own tag lets you **View Parts**, but you must choose a shelf to scan a cape in. If the code is out of date, [replace the location tag](/tags-and-printing/print-location-tags).
+
+## Part Not Found or the wrong job opens
+
+Compare the printed job number, mount ID and part name with the job. A tag can stop working after a job is deleted, a part is removed, or a mount changes between **Whole** and separate parts.
+
+If the label doesn’t match, set that piece aside until you’ve identified it. [Print the current part tag](/tags-and-printing/print-mount-tags#replace-a-tag) from the correct job. Even a new part with the same name needs its own tag.
+
+## The part didn’t move
+
+- **No connection** or **Part not moved**. Check the signal on your phone. Reopen the part to check its location before trying again.
+- **Location Full**. Move some parts to another main location or [create another one](/parts-and-locations/set-up-locations). Shelves in the same freezer share its capacity.
+- **Failed** during [continuous scanning](/parts-and-locations/scan-parts-in-and-out#scan-several-parts-into-the-same-spot). Open the failed count and check each entry. Retry just the affected tags. Check **Skipped** for any combinations you canceled.
+
+If you’re still stuck, [contact support](mailto:contact@mountmonitor.com) with the job number, mount ID, part name, destination and the message you see. Mention which tag you opened first.

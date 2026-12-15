@@ -1,22 +1,42 @@
 ---
 title: "Create or update a contract template"
-description: "Prepare reusable agreement wording and your shop signature."
-status: "placeholder"
+description: "Save the wording you reuse and have MountMonitor fill in the client and job details."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+You’ll need permission to update settings. Start with the terms you already use in your shop. Give different agreements names your team can recognize, such as **Shoulder mounts** and **Tanning only**.
 
-## Planned topics
+## Create a template
 
-- Create and name a template, edit the wording, and use supported job/client fields.
-- Preview with sample data and review the PDF layout.
-- Save or replace the shop signature used in contracts.
-- Explain template deletion and determine how changes affect existing job agreements before giving instructions.
+1. Open **Settings → Contracts → Templates** and select **Create Template**.
+2. Enter a **Template Name**, then type or paste your wording into the editor.
+3. Put the cursor where the client’s details belong. Select **Insert Auto-Fill Field** and choose a field under **Client Information**. Repeat under **Job Information** for details that change with each job.
+4. To collect a signature, place the cursor on its own line. Select **Insert Signature Placeholder → Client Signature**. Add **Taxidermist Signature** where your shop should sign.
+5. Select **Preview with Mock Job**. Check the sample details, page breaks and space for signatures. Select **Back to Edit** to make changes.
+6. Select **Create Template**. Check that the new name appears in the template list.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/contracts/template-signature.jpg" alt="The signature menu in a shoulder mount template offers Client Signature and Taxidermist Signature." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 858 232 L 790 232 M 808.0 240.7 L 790 232 L 808.0 223.3" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 858 232 L 790 232 M 808.0 240.7 L 790 232 L 808.0 223.3" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Contracts and signatures](/contracts/overview)
-- [Add a contract to a job](/contracts/add-a-contract-to-a-job)
-- [Collect a client signature](/contracts/collect-a-signature)
+<Tip>
+Typing a line for the client’s name won’t create a signing area. Use **Client Signature** so MountMonitor knows to ask for a signature after you save the job.
+</Tip>
+
+## Save your shop signature
+
+1. Open **Settings → Contracts → Signatures**.
+2. Under **Taxidermist Signature**, draw your signature with a finger or mouse. Select **Clear** if you need another try.
+3. Select **Save Signature**. Check **Saved Signature** and preview a template that uses it.
+
+To replace it, draw and save your updated signature. Use the trash icon beside a saved signature only if you want to remove it. Each client signs their own agreement on the job.
+
+## Change a template
+
+Under **Templates**, select **Edit** beside the name, make your changes and preview the result. Select **Save Changes**. To remove a template, select **Delete**, check the name and select **Delete** again. Template deletion can’t be undone.
+
+Changes to a template don’t rewrite a signed copy. To use new wording on a particular order, [review that job’s contract](/contracts/add-a-contract-to-a-job#replace-a-signed-agreement).

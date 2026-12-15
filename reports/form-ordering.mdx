@@ -1,23 +1,27 @@
 ---
 title: "Prepare a form ordering report"
-description: "Collect mount details and measurements to help order forms."
-status: "placeholder"
+description: "Put the measurements, poses and Mount IDs you need for your next form order on one list."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+1. Open **Reports → Operational Reports → Form Ordering**.
+2. Set **Date Range** to include the dates you created the jobs.
+3. Open **Filters** and choose **Mount Types**, **Species** and **Stages**. For example, select shoulder mounts, whitetails and the stage you use when a mount is ready for a form.
+4. To narrow the list further, use **Job Tags** for the whole order or **Line Item Tags** for individual mounts.
+5. Check **Results** for missing measurements first. Turn on **Only show with measurements** once you’ve identified which mounts still need measuring.
 
-## Planned topics
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/reports/form-ordering.jpg" alt="Form Ordering lists the job, mount ID, pose, direction and available measurements for each mount." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
 
-- Filter mounts by dates, species, mount type, stage and tags.
-- Show only mounts with measurements when needed.
-- Check the measurement columns before exporting.
-- Download a PDF or CSV, including separate CSV files by mount type where offered.
+## Check the list before you order
 
-## Related guides
+Match the **Job #** and **Mount ID** to the animal. Check **Main Pose**, **Direction**, **Degrees** and **Measurements** against the supplier’s chart. A mount can have a measurement saved and still be missing a size you need.
 
-- [Choose a report](/reports/overview)
-- [Set up mount types and measurements](/shop-setup/mount-types)
-- [Mounts and services breakdown](/reports/mounts-services-breakdown)
-- [Create and manage supply orders](/inventory/create-orders)
+If the same field is missing across a mount type, check its [measurement setup](/shop-setup/mount-types) and [update the job](/jobs/update-a-job).
+
+## Take the list to your supplier
+
+Choose **Download PDF** for a printed list. Choose **Export to CSV** for one mount type. With several mount types, choose **Export to ZIP** and open the downloaded folder to find one spreadsheet file per type.
+
+Downloading the report leaves the order in your hands. When you’re ready, [create a supplier order](/inventory/create-orders).

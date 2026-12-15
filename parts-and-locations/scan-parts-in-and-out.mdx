@@ -1,25 +1,51 @@
 ---
 title: "Scan parts into and out of a location"
-description: "Use QR tags to keep recorded locations up to date as items move."
-status: "placeholder"
+description: "Scan one cape into a freezer, put away a batch or check pieces out of storage."
+status: "draft"
 sidebarTitle: "Scan parts in and out"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+On **Pro** and **Master**, use your phone to match a [part tag](/tags-and-printing/print-mount-tags) to a [location tag](/tags-and-printing/print-location-tags). You can start with either one.
 
-## Planned topics
+- **Holding a cape?** Open its tag, select **Scan In** and scan the shelf tag.
+- **Standing at the freezer?** Open the shelf tag, select **Scan In** and scan the cape tag.
 
-- Open the location and select the supported scan-in or scan-out action.
-- Allow camera access and distinguish a part tag from a destination location tag.
-- Check the scan result and the part’s recorded location.
-- Use continuous scanning for several parts, review successes and failures, and stop the session.
-- Handle a Combine Parts prompt when a location is configured for it.
+## Put away one cape
 
-## Related guides
+1. Use your phone’s camera to open the QR link on the cape. Sign in if asked.
+2. Match the job number, mount ID and part name to the tag in your hand.
+3. Select **Scan In**. Allow camera access if asked.
+4. Point the camera at the tag on the destination. If the freezer has shelves, scan **Shelf A** for a cape going on that shelf.
+5. Wait for **Part updated** and check the destination. If you see **Combine Parts**, pause and [check which pieces will be combined](/parts-and-locations/set-up-location-automation#combine-parts-at-the-mounting-bench).
 
-- [Understand parts and locations](/parts-and-locations/overview)
-- [Print or reprint mount and part tags](/tags-and-printing/print-mount-tags)
-- [Print location tags](/tags-and-printing/print-location-tags)
-- [Fix problems scanning tags](/parts-and-locations/fix-scanning-problems)
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/tag-printing/location-tag-preview.jpg" alt="Four location tags for Freezer Small. The top right tag is for Shelf A. The top left tag is for the entire freezer." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 1050" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1245 161 L 1127 245 M 1146.7 241.6 L 1127 245 L 1136.6 227.5" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1245 161 L 1127 245 M 1146.7 241.6 L 1127 245 L 1136.6 227.5" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+A move can [advance the mount’s stage](/parts-and-locations/set-up-location-automation). If you just want to look up a cape, opening its tag is enough.
+
+## Scan several parts into the same spot
+
+1. With your phone’s camera, open the **destination** tag first. Check the location code at the top, then select **Scan In**.
+2. Switch from **Single** to **Continuous**. Keep the same location open and point the camera at each **part tag** in turn.
+3. Wait for the part name and result before moving to the next tag. Select a count to check the list. **In** shows successful scans, **Failed** shows what needs attention and **Skipped** includes canceled combinations.
+4. Select the **×** to close the scanner. Wait for MountMonitor to finish any scans still in progress.
+5. Review any failures, then select **View Parts** at the destination to check the batch. [Troubleshoot a failed scan](/parts-and-locations/fix-scanning-problems) before retrying that tag.
+
+A second read of a successful tag in the same session won’t move it twice. If you started with individual parts and see **Switch to continuous scanning?**, select **Keep scanning** to carry on at the same destination.
+
+## Check a part out
+
+If you already know where the part is going, scan it straight into the next location. To take it out of storage without assigning another spot yet, use the built-in **Checked Out** location.
+
+1. Open the **Checked Out** location tag, or go to **Settings → Locations** and select the eye beside **Checked Out**.
+2. Select **Scan In** and scan the **part tag**. Use **Continuous** if you’re taking out several pieces.
+3. Check that the part’s **Location** now says **Checked Out**. When you put it away again, scan it into its next location.
+
+<Tip>
+Only have a part tag? You can [change its location on the job](/parts-and-locations/move-parts#change-the-location-on-the-job) without scanning a second tag.
+</Tip>

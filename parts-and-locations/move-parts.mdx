@@ -1,23 +1,39 @@
 ---
 title: "Move a part to another location"
-description: "Update the location when a mount or part moves through the shop."
-status: "placeholder"
+description: "Change where a single piece is stored without moving the rest of the mount."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+When the cape goes to the tannery, leave the antlers on their rack. You can record the move on the job or scan the cape into its new location.
 
-## Planned topics
+## Change the location on the job
 
-- Choose a new location from the part page or the mount’s part fields.
-- Move a part by scanning a destination location tag where supported.
-- Explain location change confirmation and verify the destination contents.
-- Explain how a configured destination can also advance the mount stage or prompt to combine parts.
+Use this route to correct a location while keeping the current stage. You’ll need permission to edit the job.
 
-## Related guides
+1. On the **Jobs** board, open the job and select **Edit Job**.
+2. Under **Mounts & Services**, expand the correct mount. Check the **Mount ID**.
+3. For a **Whole** mount, change **Location**. For a split mount, select **Edit Parts** and change **Location** only on the **Cape** row.
+4. Choose each level that appears until you reach the right shelf, bin or rack. If you opened **Edit Parts**, select **Confirm**.
+5. Select **Update Job**. In **Mounts/Services**, expand the mount and open **Parts** to check the new location.
 
-- [Understand parts and locations](/parts-and-locations/overview)
-- [Scan parts into and out of a location](/parts-and-locations/scan-parts-in-and-out)
-- [Set up location automation](/parts-and-locations/set-up-location-automation)
-- [Review the tanning queue](/reports/tanning-queue)
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/parts-and-locations/move-cape.jpg" alt="Mount Parts shows the cape going to the tannery while the antlers stay on the antler rack." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 937 665 L 1008 711 M 997.6 693.9 L 1008 711 L 988.2 708.5" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 937 665 L 1008 711 M 997.6 693.9 L 1008 711 L 988.2 708.5" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+If you see one **Location** for the entire mount and need to move only the cape, [split the mount into parts first](/parts-and-locations/split-or-combine-parts). Separate parts are available on **Pro** and **Master**.
+
+## Move a part using its tag
+
+On **Pro** and **Master**, open the cape’s QR tag with your phone. Select **Scan In**, then scan the [destination tag](/tags-and-printing/print-location-tags). You can move the cape straight from the freezer to the tannery without checking it out first.
+
+A scan can [advance the mount’s stage](/parts-and-locations/set-up-location-automation) and send a client update. If **Combine Parts** appears while the antlers are still on the rack, select **Cancel**. Use **Edit Job** above to record just the cape’s new location.
+
+## Check the move
+
+On the job, check that **Cape** shows the tannery and **Antlers** still shows the rack. A change of location keeps the existing part tag valid.
+
+For a batch going to the same place, [move several parts together](/parts-and-locations/move-several-parts).

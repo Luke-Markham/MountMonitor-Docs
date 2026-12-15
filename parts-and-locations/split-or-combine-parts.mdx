@@ -1,25 +1,42 @@
 ---
 title: "Split a mount into parts or restore it to Whole"
-description: "Track separate pieces of a mount and combine the record again when appropriate."
-status: "placeholder"
+description: "Keep a cape and its antlers on one mount while tracking each piece separately."
+status: "draft"
 sidebarTitle: "Split or combine parts"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Use **Multiple Parts** on **Pro** or **Master** when pieces from one animal go to different places. If a client brings in two deer, [add two mounts](/mounts-and-services/add-a-mount) first. Each mount can have its own cape and antlers.
 
-## Planned topics
+## Split a mount
 
-- Open Mount Parts and add each separately tracked part.
-- Choose names and locations for the parts.
-- Explain that separate parts replace Whole status and deleting all parts restores Whole.
-- Explain that removed or recreated Whole/part records invalidate their old QR tags.
-- Print new tags and link to location automation when combining during scanning.
+1. On the **Jobs** board, open the job and select **Edit Job**. You can also do this while [creating a job](/jobs/create-a-job#add-a-mount).
+2. Under **Mounts & Services**, expand the mount. Check its **Mount ID**, especially if the job has two whitetails.
+3. Below the location, select **Multiple Parts**. If the mount is already split, select **Edit Parts**.
+4. In **Mount Parts**, select **Add Part**. Choose **Cape** under **Part**, then choose its **Location**. If the freezer has shelves, choose the shelf too.
+5. Select **Add Part** again. Choose **Antlers** and the rack where you put them. Add a row for each piece you’ll track separately.
+6. Select **Confirm**. Back on the job, select **Update Job** or **Create Job**.
 
-## Related guides
+The separate parts replace **Whole**. Open **Mounts/Services**, expand the mount and open **Parts** to check each location.
 
-- [Understand parts and locations](/parts-and-locations/overview)
-- [Print or reprint mount and part tags](/tags-and-printing/print-mount-tags)
-- [Set up location automation](/parts-and-locations/set-up-location-automation)
-- [Move a part to another location](/parts-and-locations/move-parts)
+## Label the right pieces
+
+[Print a tag for each part](/tags-and-printing/print-mount-tags). The old **Whole** tag stops working once you save the split.
+
+In this example, Job #270 has two whitetails. The cape and antlers for **M1** get one tag each. The other pair belongs to **M2**. Match both the mount ID and part name before you attach each tag.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/tag-printing/select-mount-tags.jpg" alt="The Mounts tab lists Antlers and Cape under M1 and Cape and Antlers under M2. All four tags are selected." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+## Put the mount back together
+
+Wait until you have all the pieces in hand. If you’re only sending the cape to the tannery, [move the cape](/parts-and-locations/move-parts) and keep the antlers on the job.
+
+1. In **Edit Job**, expand the mount and clear **Multiple Parts**.
+2. In **Remove Parts**, select **Remove** to return the mount to **Whole**. Select **Cancel** to keep tracking the pieces separately.
+3. Choose the **Location** for the whole mount and select **Update Job**.
+4. Replace the separate tags with a new **Whole** tag.
+
+You can also use **Edit Parts** to remove a single row. Removing every row and selecting **Confirm** restores **Whole**. A removed part’s QR tag won’t work again, even if you add another part with the same name.
+
+If you always bring the pieces back together at the same bench, [set up a prompt to combine parts when you scan](/parts-and-locations/set-up-location-automation#combine-parts-at-the-mounting-bench).

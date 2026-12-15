@@ -1,23 +1,38 @@
 ---
 title: "Set up automatic client updates"
-description: "Choose which new-job and stage-change updates clients receive."
-status: "placeholder"
+description: "Choose which job events send an email or text to the client."
+status: "draft"
 ---
 
+You can welcome clients when you create a job and keep them up to date as each mount progresses. For example, clients might want to hear when a cape reaches the tannery and when the mount is ready for pickup.
+
+## Choose the channels and stages
+
+1. Open **Settings → Client Portal** and select **Edit Portal Settings**.
+2. Under **Automation**, choose **Automated Emails**, **Automated SMS** or both. These are your shop’s defaults for new jobs and stage updates.
+3. Scroll to **Stages**. For each stage you want clients to hear about, select **Automated stage updates**. Clear it for stages you use only in the shop.
+4. Review the full list and select **Save Portal Settings**.
+
 <Note>
-This guide is being written. The topics below show what it will cover.
+Turning on the first method selects **all stages**. Turning off the last method clears them all. Review the stages before saving, especially if you only want to send one or two updates.
 </Note>
 
-## Planned topics
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/client-portal/portal-edit.jpg" alt="Under Automation, email and SMS updates are both turned on." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 590 90 L 491 145 M 511.0 143.9 L 491 145 L 502.5 128.6" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 590 90 L 491 145 M 511.0 143.9 L 491 145 L 502.5 128.6" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- Choose automatic email and SMS options in portal settings.
-- Select the stages that send automatic updates and maintain the explanations clients see.
-- Explain which actions can trigger messages and what the client receives.
-- Explain how enabling or disabling automation affects stage selection and review the result before saving.
+## What the client receives
 
-## Related guides
+The automatic welcome email for a new job includes the [invoice](/invoices/overview). A stage update tells the client how the work is progressing. Add [photos and answers to common questions](/client-portal/explain-stages-to-clients) to explain the stage when the client opens the portal.
 
-- [Messages and notifications](/messages/overview)
-- [Explain progress stages to clients](/client-portal/explain-stages-to-clients)
-- [Check whether a message was delivered](/messages/check-message-delivery)
-- [Update client details and preferences](/clients/update-a-client)
+Saving a stage change on a job, [updating several jobs](/jobs/update-several-jobs) or [scanning a part into a location](/parts-and-locations/set-up-location-automation) can trigger updates. Check the destination stage before moving a batch.
+
+## If one client doesn’t get an update
+
+Check **Automated Emails** and **Automated SMS** on the [client record](/clients/update-a-client). Individual preferences can override the shop defaults. A text also needs an eligible **+1** number, available messages on your plan and a client who hasn’t opted out.
+
+Open **Communications** on the job to [check delivery](/messages/check-message-delivery). If you only need to tell one person something, [send a message](/messages/send-and-reply).

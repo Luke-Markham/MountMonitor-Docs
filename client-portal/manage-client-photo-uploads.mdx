@@ -1,22 +1,38 @@
 ---
 title: "Let clients upload photos"
-description: "Allow clients to send photos and notes for the correct mount."
-status: "placeholder"
+description: "Let a client attach reference photos directly to the animal they belong to."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+## Turn on uploads
 
-## Planned topics
+1. Open **Settings → Client Portal → Edit Portal Settings**.
+2. Under **Appearance & Behavior**, select **Allow Client Photo Uploads**.
+3. Select **Save Portal Settings**, then [send the client their portal link](/client-portal/share-portal-access).
 
-- Enable Allow Client Photo Uploads in portal settings.
-- Explain where uploaded pictures and optional notes are attached.
-- Review upload limits and what the client sees when uploads are unavailable.
-- Connect a direct portal upload to messages and the job’s mount/files record without treating them as the same action.
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/client-portal/portal-edit.jpg" alt="Allow Client Photo Uploads is under Mount Images in Appearance and Behavior." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 701 672 L 604 672 M 622.0 680.7 L 604 672 L 622.0 663.3" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 701 672 L 604 672 M 622.0 680.7 L 604 672 L 622.0 663.3" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-## Related guides
+## What the client does
 
-- [Client portal](/client-portal/overview)
-- [Customize the client portal](/client-portal/customize-the-portal)
-- [Send and reply to client messages](/messages/send-and-reply)
+1. Open the portal, find the job and check the mount. For two whitetails on one job, check the mount type and pose before choosing.
+2. Select **Photos** with the upload icon. In **Upload Example Photos**, choose the pictures to share.
+3. Check **Selected Photos**. Select **Remove** to take out a wrong picture. If **Add a Note** appears, describe what to look for in up to 200 characters.
+4. Select **Upload** with the photo count and wait for **Photos uploaded successfully!**
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/client-portal/upload-photos.png" alt="The client’s Upload Example Photos window shows the mount, the photo area and Add a Note." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+Each mount can have up to **three client photos**, up to **2 MB each**. Earlier uploads count toward the three. Once all spaces are used, the upload button disappears. The client can still send another picture through [Messages](/messages/send-and-reply) if you’ve enabled it.
+
+## Find the photos in the shop
+
+Open the job, select **Mounts/Services** and expand the mount. Check **Photos** and, if the client included a note, **Client Note**. The photos are already attached to that mount.
+
+A photo sent in a conversation stays in the chat until you [link it to the job or mount](/messages/send-and-reply#save-a-reference-photo-from-a-message).

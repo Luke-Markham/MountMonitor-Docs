@@ -1,21 +1,25 @@
 ---
 title: "Find parts with the location report"
-description: "List the parts stored in a particular location or across your shop."
-status: "placeholder"
+description: "Make a list of what should be in a freezer, on a rack or at another location."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+## Check one storage area
 
-## Planned topics
+1. Open **Reports → Operational Reports → Location & Parts Report**.
+2. Under **Filters**, set **Primary Location**. If you’ve divided the location into smaller areas, choose the shelf or bin you want to check.
+3. Use **Job Tags**, **Mount Tags**, **Stages** or **Payment Status** to narrow the list. To look for one cape, search by client or job number.
+4. Under **Results**, compare **Job #**, **Mount ID** and **Part Name** with each [printed tag](/tags-and-printing/print-mount-tags). Look at **Location** and **Last Updated** if something is out of place.
+5. Select **Download PDF** to print a checklist or **Export to CSV** for a spreadsheet.
 
-- Choose one location or all locations.
-- Use supported filters to narrow the list.
-- Read part, mount and job details.
-- Export or print a report for checking storage.
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/reports/location-parts.jpg" alt="Location Parts Report shows separate rows for capes and antlers with their job numbers and storage locations." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
 
-## Related guides
+## Check across the shop
 
-- [Choose a report](/reports/overview)
-- [Create and use a custom report](/reports/custom-reports)
+Choose **All Locations** and review **Exclude Locations**. **With Client** and **Checked Out** can be excluded to start with. Remove either exclusion if you want those parts on the list.
+
+**Stale Parts** highlights up to three parts with the oldest recorded updates. **Value in Storage** counts the mount’s price once even when both the cape and antlers appear.
+
+If you find a part somewhere else, [update its location](/parts-and-locations/move-parts), then run the report again.

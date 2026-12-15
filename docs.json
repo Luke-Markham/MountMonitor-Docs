@@ -26,6 +26,75 @@
             ]
           },
           {
+            "group": "Jobs",
+            "expanded": false,
+            "pages": [
+              "jobs/overview",
+              "jobs/create-a-job",
+              "jobs/find-and-filter-jobs",
+              "jobs/update-a-job",
+              "jobs/change-the-client-on-a-job",
+              "jobs/add-notes-and-files",
+              "jobs/update-several-jobs",
+              "jobs/print-job-cards",
+              "jobs/close-or-reopen-a-job",
+              "jobs/delete-a-job",
+              "jobs/check-job-history",
+              {
+                "group": "Mounts and services",
+                "expanded": false,
+                "pages": [
+                  "mounts-and-services/overview",
+                  "mounts-and-services/add-a-mount",
+                  "mounts-and-services/add-a-service",
+                  "mounts-and-services/record-instructions-and-photos",
+                  "mounts-and-services/update-mount-stages",
+                  "mounts-and-services/set-estimated-completion-dates",
+                  "mounts-and-services/edit-several-items"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Clients",
+            "expanded": false,
+            "pages": [
+              "clients/overview",
+              "clients/add-a-client",
+              "clients/quick-create-a-client",
+              "clients/find-clients-and-their-jobs",
+              "clients/update-a-client",
+              "clients/add-client-notes-and-files",
+              "clients/check-client-history",
+              "clients/archive-or-delete-a-client"
+            ]
+          },
+          {
+            "group": "Bookings",
+            "expanded": false,
+            "pages": [
+              "bookings/overview",
+              "bookings/set-up-a-booking-form",
+              "bookings/share-a-booking-form",
+              "bookings/review-a-booking",
+              "bookings/manage-partner-booking-forms"
+            ]
+          },
+          {
+            "group": "Price list",
+            "expanded": false,
+            "pages": [
+              "shop-setup/price-list",
+              "price-list/add-a-mount-price",
+              "price-list/add-a-service-price",
+              "price-list/change-prices-and-deposits",
+              "price-list/adjust-several-prices",
+              "price-list/rename-or-remove-an-item",
+              "price-list/view-price-history",
+              "price-list/export-your-price-list"
+            ]
+          },
+          {
             "group": "Payments",
             "expanded": false,
             "pages": [
@@ -69,50 +138,6 @@
             ]
           },
           {
-            "group": "Price list",
-            "expanded": false,
-            "pages": [
-              "shop-setup/price-list",
-              "price-list/add-a-mount-price",
-              "price-list/add-a-service-price",
-              "price-list/change-prices-and-deposits",
-              "price-list/adjust-several-prices",
-              "price-list/rename-or-remove-an-item",
-              "price-list/view-price-history",
-              "price-list/export-your-price-list"
-            ]
-          },
-          {
-            "group": "Jobs",
-            "expanded": false,
-            "pages": [
-              "jobs/overview",
-              "jobs/create-a-job",
-              "jobs/find-and-filter-jobs",
-              "jobs/update-a-job",
-              "jobs/change-the-client-on-a-job",
-              "jobs/add-notes-and-files",
-              "jobs/update-several-jobs",
-              "jobs/print-job-cards",
-              "jobs/close-or-reopen-a-job",
-              "jobs/delete-a-job",
-              "jobs/check-job-history",
-              {
-                "group": "Mounts and services",
-                "expanded": false,
-                "pages": [
-                  "mounts-and-services/overview",
-                  "mounts-and-services/add-a-mount",
-                  "mounts-and-services/add-a-service",
-                  "mounts-and-services/record-instructions-and-photos",
-                  "mounts-and-services/update-mount-stages",
-                  "mounts-and-services/set-estimated-completion-dates",
-                  "mounts-and-services/edit-several-items"
-                ]
-              }
-            ]
-          },
-          {
             "group": "Tagging",
             "expanded": false,
             "pages": [
@@ -120,20 +145,6 @@
               "clients/organize-clients-with-tags",
               "jobs/organize-jobs-with-tags",
               "mounts-and-services/organize-mounts-with-tags"
-            ]
-          },
-          {
-            "group": "Clients",
-            "expanded": false,
-            "pages": [
-              "clients/overview",
-              "clients/add-a-client",
-              "clients/quick-create-a-client",
-              "clients/find-clients-and-their-jobs",
-              "clients/update-a-client",
-              "clients/add-client-notes-and-files",
-              "clients/check-client-history",
-              "clients/archive-or-delete-a-client"
             ]
           },
           {
@@ -165,38 +176,6 @@
             ]
           },
           {
-            "group": "Messages and client portal",
-            "expanded": false,
-            "pages": [
-              "messages/overview",
-              "messages/send-and-reply",
-              "messages/set-up-automatic-updates",
-              "messages/send-a-job-update",
-              "messages/check-message-delivery",
-              {
-                "group": "Client portal",
-                "expanded": false,
-                "pages": [
-                  "client-portal/overview",
-                  "client-portal/share-portal-access",
-                  "client-portal/customize-the-portal",
-                  "client-portal/explain-stages-to-clients",
-                  "client-portal/manage-client-photo-uploads"
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Bookings",
-            "expanded": false,
-            "pages": [
-              "bookings/overview",
-              "bookings/set-up-a-booking-form",
-              "bookings/share-a-booking-form",
-              "bookings/review-a-booking"
-            ]
-          },
-          {
             "group": "Stock, supplies, and expenses",
             "expanded": false,
             "pages": [
@@ -216,6 +195,28 @@
                   "expenses/review-job-costs"
                 ]
               }
+            ]
+          },
+          {
+            "group": "Messages",
+            "expanded": false,
+            "pages": [
+              "messages/overview",
+              "messages/send-and-reply",
+              "messages/set-up-automatic-updates",
+              "messages/send-a-job-update",
+              "messages/check-message-delivery"
+            ]
+          },
+          {
+            "group": "Client Portal",
+            "expanded": false,
+            "pages": [
+              "client-portal/overview",
+              "client-portal/share-portal-access",
+              "client-portal/customize-the-portal",
+              "client-portal/explain-stages-to-clients",
+              "client-portal/manage-client-photo-uploads"
             ]
           },
           {
@@ -304,7 +305,7 @@
     "options": []
   },
   "banner": {
-    "content": "Draft documentation — guides are being written.",
+    "content": "Draft guides for review.",
     "dismissible": false,
     "color": {
       "light": "#0066A4",

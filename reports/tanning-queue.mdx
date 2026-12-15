@@ -1,22 +1,23 @@
 ---
 title: "Review the tanning queue"
-description: "Find the mounts currently in your tanning stages."
-status: "placeholder"
+description: "Find mounts currently in a tanning stage and make a list to check against a tannery run."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+1. Open **Reports → Operational Reports → Tanning Queue**. The page opens as **Tanning Operations Report**.
+2. Under **Filters**, check **Tanning Stage**. If your shop has both *Sent to tannery* and *Back from tanning*, choose the one you need.
+3. Choose **Date Range** and **Date Filter On**. **Updated** uses the mount’s last change. **Created** uses when the mount was added. **Estimated Completion** uses its expected finish date.
+4. To check a particular batch, choose **Job Tags** or **Mount Tags**, or search for a client, species, mount type or job number.
+5. Check the **Species Breakdown** and **Mount Types**, then compare **Job ID**, **Mount ID** and **Notes** with your paperwork. Select **Download PDF** or **Export to CSV**.
 
-## Planned topics
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/reports/tanning.jpg" alt="The Tanning Operations Report shows two whitetail shoulder mounts in Tanning, with a job number and mount ID for each." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
 
-- Select the tanning stage and date filters.
-- Read the list of specimens and relevant totals.
-- Export the queue.
-- Explain why a mount may be missing when its stage does not match.
+## Why is a cape missing?
 
-## Related guides
+The report checks the mount’s **current stage**. If the mount has moved on to form prep, it won’t appear under the tanning stage it passed through. Open the job and check the [mount’s stage](/mounts-and-services/update-mount-stages).
 
-- [Stages](/shop-setup/stages)
-- [Choose a report](/reports/overview)
-- [Create and use a custom report](/reports/custom-reports)
+If the stage itself is missing, check your [stage names](/shop-setup/stages). MountMonitor looks for names containing *tan*, such as *Tannery*. A stage called *Sent out* can be missed.
+
+If the stage is right, widen the dates and clear the tag filters. To find the physical cape, check its [location](/reports/location-parts).

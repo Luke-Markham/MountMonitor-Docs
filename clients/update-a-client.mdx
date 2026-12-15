@@ -1,24 +1,38 @@
 ---
 title: "Update client details and preferences"
-description: "Keep contact information and client preferences current."
-status: "placeholder"
+description: "Correct contact details and choose how one client receives automatic stage updates."
+status: "draft"
 sidebarTitle: "Update client details"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+1. Open **Clients**, [find the client](/clients/find-clients-and-their-jobs) and select **Edit Client**.
+2. Update the name, **Company**, phone or **Email**. For a new address, choose the country first and check the remaining address fields.
+3. Review **ID**, [Tags](/clients/organize-clients-with-tags) and **Priority** if needed. Keep instructions for a specific animal on its mount.
+4. Under **Automated Emails** and **Automated SMS**, choose how this client gets stage updates. You can choose a different setting for each.
+5. Select **Update Client**. Check the saved details before sending a message or [portal link](/client-portal/share-portal-access).
 
-## Planned topics
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/clients/client-record.jpg" alt="The client’s Details tab with Edit Client at the lower right." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1231 777 L 1296 830 M 1287.5 811.9 L 1296 830 L 1276.5 825.4" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1231 777 L 1296 830 M 1287.5 811.9 L 1296 830 L 1276.5 825.4" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- Use Edit Client to change contact details, address, company, identifiers, notes, and tags.
-- Explain client tags such as Active and Inactive and the difference from job tags.
-- Review automatic stage email and SMS overrides against shop defaults.
-- Explain currency restrictions once jobs exist and connected-accounting behavior.
-- Confirm the saved client details and relevant job/contact displays.
+## Choose the update settings
 
-## Related guides
+- **Global** follows the [shop’s settings](/messages/set-up-automatic-updates). On the new client form this choice is called **General**.
+- **Always** turns on that method for the client. The stage still needs automatic updates enabled.
+- **Never** turns it off for this client. For example, leave email on **Global** and choose **Never** for text updates if they prefer email.
 
-- [Understand client records](/clients/overview)
-- [Archive or delete a client](/clients/archive-or-delete-a-client)
-- [Change the client on a job](/jobs/change-the-client-on-a-job)
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/clients/client-options.jpg" alt="The client’s Automated Emails setting follows the shop default. Automated SMS is set to Never." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
+
+If **SMS Alerts** shows **Opted out**, changing this setting won’t resubscribe the client. They can reply **START** to opt back in.
+
+## Why can’t I change the currency?
+
+Once a client has jobs, a payment or a linked QuickBooks customer can lock **Currency**. Check the notice beside the field. If a correction is needed, [contact support](/account/get-help) before changing any payment or creating a duplicate record.
+
+If **Edit Client** is missing, ask the owner to check your [client permissions](/team/permissions).

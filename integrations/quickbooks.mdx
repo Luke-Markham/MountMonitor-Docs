@@ -1,25 +1,48 @@
 ---
 title: "Connect QuickBooks and understand syncing"
-description: "Set up the accounting connection and understand how client, job and payment records are shared."
-status: "placeholder"
+description: "Link QuickBooks Online, then choose which MountMonitor clients and jobs to send over."
+status: "draft"
 sidebarTitle: "Connect QuickBooks"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+## Before you connect
 
-## Planned topics
+Open **Settings → Invoicing**. You’ll need access to your shop’s settings and permission to connect the correct QuickBooks Online company.
 
-- Review the prerequisites shown during setup.
-- Connect QuickBooks and choose the required account and tax options.
-- Explain client and job sync switches.
-- Describe what creating and updating records sends to QuickBooks.
-- Explain which changes made directly in QuickBooks do not return to MountMonitor.
-- Find help for mismatched or disconnected records.
+Select **Connect QuickBooks Online** to see **QuickBooks Prerequisites**. Check that you have an account with the type **Bank** and sales tax set up in QuickBooks. The setup window includes help links for both. If you’re unsure which account or tax rate to use, check with your bookkeeper before continuing.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/integrations/quickbooks.jpg" alt="Connect QuickBooks Online appears at the bottom of Settings under Invoicing." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1117 718 L 988 786 M 1008.0 785.3 L 988 786 L 999.9 769.9" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1117 718 L 988 786 M 1008.0 785.3 L 988 786 L 999.9 769.9" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
 
-- [Connect MountMonitor with other tools](/integrations/overview)
-- [Contact support and follow a request](/account/get-help)
-- [Job totals report](/reports/job-totals)
+## Connect your company
+
+1. In **QuickBooks Prerequisites**, select **Connect QuickBooks Online**. Sign in to QuickBooks, check the company name and approve the connection.
+2. When you return to MountMonitor, select **Continue** in **QuickBooks Setup**. Read the **Income Account** step. MountMonitor uses **MountMonitor Income** for items it creates from your mounts and services.
+3. Select **Next**. Under **Bank Account**, choose the QuickBooks account where you want synced payments recorded.
+4. Under **Tax Rate**, choose the rate for your shop. If the rate has several parts, check the combined rate and its breakdown.
+5. Select **Next** through the remaining screens, including **Discounts & Deposits** and the examples of how syncing works. Select **Finish**.
+6. Return to **Settings → Invoicing** and check the connected company before you sync a job.
+
+## Sync the client first, then the job
+
+1. [Add a client](/clients/add-a-client) or [edit an existing client](/clients/update-a-client). Turn on **Sync to QuickBooks**. If a matching customer already exists, compare the details before saving.
+2. [Create a job](/jobs/create-a-job) for that client. Check **Sync to QuickBooks** on the job. Leave it off if you want to keep this job in MountMonitor only.
+3. Save the job. Open the corresponding QuickBooks invoice and compare the client, work, tax and total.
+
+The client must be synced before a job can sync. Turning off the client switch stops future client updates from going to QuickBooks.
+
+## Where should I make changes?
+
+- **Client details and work.** Update the client or job in MountMonitor. Changes you make directly to a QuickBooks customer, invoice items, prices or discounts won’t update the MountMonitor job. Leave the items MountMonitor creates in QuickBooks unchanged.
+- **Payments.** A payment recorded on a synced job can create a corresponding payment or deposit in QuickBooks. If a client pays the linked invoice through QuickBooks, check **Billing** on the MountMonitor job before entering anything. The payment can come back automatically.
+
+## If the two records don’t match
+
+If you see **Reconnect QuickBooks**, select it and sign in to the same company. For **Accounting settings unavailable**, use **Retry**. If the message names a QuickBooks category, check whether a mount or service has the same name as that category.
+
+Check the job’s **Billing** tab and the QuickBooks invoice side by side. A sync error can happen after a payment succeeds. Don’t take the payment again to fix the invoice. [Contact support](/account/get-help) with the job number, invoice number and exact message if the records still differ.

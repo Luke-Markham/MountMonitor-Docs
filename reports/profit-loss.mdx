@@ -1,24 +1,31 @@
 ---
-title: "Profit and loss report"
-description: "Compare income and recorded costs over a selected period."
-status: "placeholder"
+title: "Read the profit and loss report"
+description: "Compare payments with purchases, or check job revenue against materials and expenses."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Open **Reports → Financial Reports → Profit & Loss** and choose the dates you want to review. This report uses your shop’s home currency. Your shop needs Standard or higher with supplies enabled.
 
-## Planned topics
+## For payments and purchases, choose Cash Basis
 
-- Explain Cash Basis and Accrual Basis in plain language.
-- Show which revenue, materials and other expenses count.
-- Read gross profit and net figures using the implemented definitions.
-- Choose dates and export results.
-- Explain which unrecorded shop costs are absent.
+- **Money In** counts job payments by payment date, less recorded refunds and processing fees passed on to clients.
+- **Money Out** includes [orders marked as expenses](/inventory/receive-orders) by the date you received them and [one-off expenses](/expenses/log-expense) by the date you entered for each purchase.
+- **Net** is the difference between the two.
 
-## Related guides
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/reports/profit-loss.jpg" alt="On Cash Basis, $2,125 in payments less $151 in spending leaves $1,974." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+</div>
 
-- [Choose a report](/reports/overview)
-- [Cash flow report](/reports/cash-flow)
-- [Job profitability report](/reports/job-profitability)
-- [Expenses](/expenses/overview)
+## For work you took in, choose Accrual Basis
+
+- **Revenue** uses the full amounts for jobs created in the period, less processing fees passed on to clients. This includes work clients haven’t paid for yet.
+- **Cost of Goods Sold** is the cost of [materials used on those jobs](/inventory/materials-on-jobs). Subtract that from revenue to get **Gross Profit**.
+- **Operating Expenses** includes one-off expenses dated in the period. Subtract these from gross profit to get **Net Profit**.
+
+For example, you receive a box of forms in May and use one on a job opened in June. **Cash Basis** counts the purchase in May if you marked the order as an expense. **Accrual Basis** counts the form used on the June job.
+
+## Check the figures
+
+Choose **Summary** for the whole period or **By Month** to compare months. Costs you haven’t recorded and card fees your shop absorbs can be missing. Check [purchases](/reports/cash-flow) and [job margins](/reports/job-profitability) if a figure looks high.
+
+Use **Export to CSV** for a spreadsheet or **Download PDF** to print.

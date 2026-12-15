@@ -1,22 +1,50 @@
 ---
 title: "Change or remove shop locations"
-description: "Update a storage layout while keeping tracked parts accounted for."
-status: "placeholder"
+description: "Reorder your list, add shelves to a freezer in use or replace an old location."
+status: "draft"
 ---
 
-<Note>
-This guide is being written. The topics below show what it will cover.
-</Note>
+Open **Settings → Locations** and select **Edit Locations**. You’ll need permission to update settings. **Save Locations** applies all pending changes together. **Cancel** discards unsaved changes to the list.
 
-## Planned topics
+## Put the locations you use most at the top
 
-- Enter location editing, adjust names or layout, and review pending changes.
-- Explain Confirm and Save versus discarding unsaved changes.
-- Move stored items before removing a location that is in use.
-- Explain protected locations and when changed codes require replacement labels.
+1. Drag the handle to the left of a location name to move it up or down.
+2. Select **Save Locations** and check the order in the job form’s **Location** list.
 
-## Related guides
+Reordering leaves the parts and their QR tags as they are. **Checked Out** is built in. It stays at the bottom of the list and can’t be deleted.
 
-- [Understand parts and locations](/parts-and-locations/overview)
-- [Move a part to another location](/parts-and-locations/move-parts)
-- [Print location tags](/tags-and-printing/print-location-tags)
+## Add shelves to a freezer in use
+
+On **Pro** and **Master**, **Create Sub Locations** is available when the location is empty and has no layout yet.
+
+1. Open the freezer using its eye icon and select **View Parts**. Make a note of the job numbers and mount IDs you’ll need when putting the parts back.
+2. [Move the parts together](/parts-and-locations/move-several-parts) to a temporary location. You can use **Checked Out** while you reorganize.
+3. Return to **Settings → Locations**. [Add the shelves](/parts-and-locations/set-up-locations#add-shelves-to-a-location) and save the layout.
+4. [Label each shelf](/tags-and-printing/print-location-tags) and move the parts back to their exact spots. Check **View Parts** for each shelf.
+
+<div style={{ maxWidth: "760px", margin: "24px auto", position: "relative" }}>
+  <img src="/images/parts-and-locations/add-shelves.jpg" alt="The empty Upright Freezer is expanded in Edit Locations. Create Sub Locations is available." style={{ width: "100%", display: "block", borderRadius: "10px" }} />
+  <svg viewBox="0 0 1440 900" aria-hidden="true" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" }}>
+    <path d="M 1102 516 L 1002 562 M 1022.0 562.4 L 1002 562 L 1014.7 546.6" fill="none" stroke="white" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M 1102 516 L 1002 562 M 1022.0 562.4 L 1002 562 L 1014.7 546.6" fill="none" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+</div>
+
+Moving a part updates its record separately. Selecting **Cancel** in settings won’t put parts back where they were.
+
+## Rename or replace a location
+
+To change a saved location’s name, create the new location first. This also works if you need a different layout, such as replacing numbered bins with lettered shelves.
+
+1. [Create and save the replacement](/parts-and-locations/set-up-locations). Check its [stage and combine settings](/parts-and-locations/set-up-location-automation) before moving anything.
+2. [Move the parts](/parts-and-locations/move-parts) to the new location. Check every shelf in the old location.
+3. Replace the **location tags** wherever the printed name or code has changed. Moving a part by itself leaves its **part tag** valid.
+4. Follow the steps below to remove the old location.
+
+## Remove an empty location
+
+1. In **Settings → Locations**, select **Edit Locations**.
+2. Check the name, then select the red trash icon beside the location.
+3. Select **Save Locations**. Check that the old name is gone and take down any remaining location labels.
+
+If the trash icon is missing, check for parts in the location and its shelves. MountMonitor won’t delete a location that still holds parts.
