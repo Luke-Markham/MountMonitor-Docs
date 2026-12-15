@@ -304,14 +304,6 @@
   "contextual": {
     "options": []
   },
-  "banner": {
-    "content": "Draft guides for review.",
-    "dismissible": false,
-    "color": {
-      "light": "#0066A4",
-      "dark": "#003352"
-    }
-  },
   "seo": {
     "metatags": {
       "robots": "noindex, nofollow"
